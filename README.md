@@ -1,4 +1,4 @@
-### Hi, I'm Nikos 👋
+### Hi 👋
 
 I build **[Plumbnote](https://plumbnote.com)**: local-first, open-source tools for people shipping AI agents and automations. No account, no telemetry, MIT.
 
