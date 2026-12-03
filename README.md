@@ -36,7 +36,6 @@ Everything I open-source follows the same rules: **local-first · no account · 
 
 **[PlumbCheck](https://github.com/stepan4002/plumbcheck)** is unit tests for what your AI agent *does*: replay tool calls from fixtures, block forbidden or unapproved actions, attack the agent with prompt injection, and compare models, with zero live tool calls.
 
-[![Stars](https://img.shields.io/github/stars/stepan4002/plumbcheck?style=flat-square&logo=github&label=stars)](https://github.com/stepan4002/plumbcheck)
 [![npm](https://img.shields.io/npm/v/plumbcheck?style=flat-square&logo=npm)](https://www.npmjs.com/package/plumbcheck)
 [![PyPI](https://img.shields.io/pypi/v/plumbcheck?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/plumbcheck/)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.stepan4002%2Fplumbcheck-6E56CF?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=plumbcheck)
@@ -80,14 +79,6 @@ npx -y plumbcheck control  # let Claude or another assistant write and run the t
   <img src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-</p>
-
----
-
-## 📈 On GitHub
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=stepan4002&hide_border=true&background=00000000&ring=3024FF&fire=3024FF&currStreakLabel=3024FF&sideLabels=6B7280&dates=6B7280&sideNums=6B7280&currStreakNum=6B7280" alt="GitHub contribution streak" />
 </p>
 
 ---
