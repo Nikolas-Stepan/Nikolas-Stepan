@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 06 Dec 2026, 17:21 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/47672530690)
+Checked 06 Dec 2026, 17:24 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/47672816870)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -135,12 +135,12 @@ This week I opened **72 public PRs**, had **54 merged**, and published **0 relea
 - 05 Dec — Pushed work to **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck)
 - 05 Dec — Closed issue in **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck/issues)
 - 04 Dec — Opened issue in **521xueweihan/HelloGitHub** [↗](https://github.com/521xueweihan/HelloGitHub/issues)
-- 04 Dec — Pushed work to **Nikolas-Stepan/awesome-llm-security** [↗](https://github.com/Nikolas-Stepan/awesome-llm-security)
-- 03 Dec — Pushed work to **Nikolas-Stepan/toolsdk-mcp-registry** [↗](https://github.com/Nikolas-Stepan/toolsdk-mcp-registry)
+- 03 Dec — Opened issue in **ruanyf/weekly** [↗](https://github.com/ruanyf/weekly/issues)
+- 03 Dec — Opened issue in **strbbrn/freemcp-registry** [↗](https://github.com/strbbrn/freemcp-registry/issues)
 
 *Coverage is partial: GitHub's 300-event feed cap was reached, or a supplementary search was incomplete. Explicitly public PR/review searches and release history supplement the feed; pushes and comments can still be undercounted. Zero means none observed.*
 
-<sub>Last refreshed: 06 December 2026, 17:21 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 06 December 2026, 17:24 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
