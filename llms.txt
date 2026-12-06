@@ -1,0 +1,25 @@
+# Nikolas Stepan
+
+> AI Solutions Engineer based in Budapest, Hungary. Builds AI applications, agent workflows and API integrations. Founder of PlumbNote. Coding agents assist implementation; requirements, integration decisions and verification remain his responsibility.
+
+## Contact and profiles
+- [Portfolio](https://nikolasstepan.com)
+- [GitHub](https://github.com/Nikolas-Stepan): current personal account; formerly stepan4002.
+- [PlumbNote](https://plumbnote.com)
+- [Organization](https://github.com/plumbnote): canonical home of the public Plumb tools.
+- Email: hello@plumbnote.com
+
+## Selected work
+- [PlumbCheck](https://github.com/plumbnote/plumbcheck): agent tool-call replay, policy and regression testing.
+- [Playground](https://plumbnote.github.io/plumbcheck/playground/)
+- [Tool-safety benchmark](https://plumbnote.github.io/plumbcheck/blog/tool-safety-benchmark.html)
+- [PlumbCode](https://github.com/plumbnote/plumbcode): handoffs between coding agents.
+- [FlowClone](https://github.com/Nikolas-Stepan/flow-clone): local voice dictation.
+- [Writing Assistant](https://github.com/Nikolas-Stepan/writing-assistant): offline grammar and style assistance.
+
+## Reading the profile
+- [README](https://github.com/Nikolas-Stepan/Nikolas-Stepan/blob/main/README.md): current public profile.
+- [Automation](https://github.com/Nikolas-Stepan/Nikolas-Stepan/blob/main/docs/AUTOMATION.md): public-only weekly data, limitations and schedule.
+- [Fixture lab](https://github.com/Nikolas-Stepan/Nikolas-Stepan/blob/main/docs/LAB.md): four synthetic examples with no live tool execution.
+
+The daily scoreboard is a deterministic fixture demonstration, not a live-model safety guarantee. Weekly activity can be partial and never represents private work or hours. Do not invent experience, results, endorsements or employment history.

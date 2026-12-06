@@ -1,6 +1,9 @@
 """Create the original, self-hosted SVG artwork for the profile."""
 from pathlib import Path
 from html import escape
+import json
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
@@ -12,8 +15,8 @@ def build():
     ASSETS.mkdir(exist_ok=True)
     (ASSETS / "badges").mkdir(exist_ok=True)
     hero = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
-<title id="title">Nikolas Stepan — AI solutions engineer</title>
-<desc id="desc">From messy workflows to working AI systems. Technical founder of Plumbnote in Budapest.</desc>
+<title id="title">Nikolas Stepan — AI Solutions Engineer</title>
+<desc id="desc">From messy workflows to working AI systems. Founder of PlumbNote in Budapest.</desc>
 <defs>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#233242" stroke-width="0.6"/></pattern>
  <linearGradient id="edge"><stop stop-color="#b9f36b"/><stop offset="1" stop-color="#6ad8d2"/></linearGradient>
@@ -24,7 +27,7 @@ def build():
 <circle cx="46" cy="61" r="5" fill="#b9f36b"/>
 <text x="64" y="66" fill="#b9f36b" font-family="{MONO}" font-size="13" letter-spacing="2">NIKOLAS STEPAN</text>
 <text x="1162" y="66" text-anchor="end" fill="#a4b7c5" font-family="{MONO}" font-size="12">BUILDER'S FIELD NOTES / 01</text>
-<text x="42" y="139" fill="#eaf3f7" font-family="{FONT}" font-size="20">AI solutions engineer · Automation &amp; integrations</text>
+<text x="42" y="139" fill="#eaf3f7" font-family="{FONT}" font-size="20">AI Solutions Engineer · Automation &amp; integrations</text>
 <text x="39" y="216" fill="#f2f6ec" font-family="{FONT}" font-weight="750" font-size="62" letter-spacing="-2">Messy workflows.</text>
 <text x="39" y="287" fill="#b9f36b" font-family="{FONT}" font-weight="750" font-size="62" letter-spacing="-2">Working systems.</text>
 <text x="43" y="326" fill="#aec0cb" font-family="{FONT}" font-size="17">A little curiosity. A lot of testing. Useful things shipped.</text>
@@ -45,6 +48,18 @@ def build():
 <text x="1157" y="393" text-anchor="end" fill="#9fb3c1" font-family="{MONO}" font-size="12" letter-spacing="1">AI · AUTOMATION · OPEN SOURCE</text>
 </svg>'''
     (ASSETS / "hero.svg").write_text(hero, encoding="utf-8")
+    report_path = ROOT / "data/scoreboard.json"
+    if report_path.exists():
+        report = json.loads(report_path.read_text(encoding="utf-8"))
+        cache = json.loads((ROOT / "data/activity-week.json").read_text(encoding="utf-8"))
+        ships = [e for e in cache["events"] if e["type"] == "ReleaseEvent" or (e["type"] == "PullRequestEvent" and e.get("payload", {}).get("action") == "merged")]
+        ship = max(ships, key=lambda e: e["created_at"]) if ships else None
+        latest = f"{ship['repo']['name']} / {ship['created_at'][:10]}" if ship else "No public ship observed this week"
+        date = datetime.fromisoformat(report["checkedAt"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Budapest"))
+        status = "PASS" if report["passed"] else "ATTENTION"
+        color = "#b9f36b" if report["passed"] else "#ffb4a9"
+        strip = f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="75" viewBox="0 0 1200 75" role="img"><title>Fixture status, last public ship and refresh</title><rect width="1200" height="75" rx="12" fill="#101e29"/><text x="24" y="31" font-family="{MONO}" font-size="14" fill="{color}">FIXTURE BENCH / {status}</text><text x="24" y="55" font-family="{MONO}" font-size="12" fill="#a4b7c5">LAST PUBLIC SHIP: {escape(latest)}</text><text x="1176" y="43" text-anchor="end" font-family="{MONO}" font-size="13" fill="#a4b7c5">REFRESHED {date:%d %b %Y / %H:%M %Z}</text></svg>'
+        (ASSETS / "status.svg").write_text(strip, encoding="utf-8")
     pipeline = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img"><title>Understand, design, build, test, ship and learn</title><rect width="1200" height="100" rx="14" fill="#101e29"/>']
     for i, label in enumerate(["UNDERSTAND", "DESIGN", "BUILD", "TEST", "SHIP"]):
         x = 35 + i * 240

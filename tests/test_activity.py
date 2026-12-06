@@ -99,6 +99,23 @@ class ActivityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             replace_section("no markers", "new")
 
+    def test_search_and_feed_pr_overlap_count_once(self):
+        opened = event("feed", type="PullRequestEvent", payload={"action": "opened", "number": 7})
+        search = event("search:7", type="PullRequestEvent", payload={"action": "opened", "pull_request": {"number": 7, "title": "Full title"}})
+        merged = event("merged", type="PullRequestEvent", payload={"action": "closed", "pull_request": {"number": 7, "merged": True}})
+        summary = summarise([search, opened, merged], NOW)
+        self.assertEqual(summary["counts"]["opened"], 1)
+        self.assertEqual(summary["counts"]["merged"], 1)
+
+    def test_third_party_pushes_removed_and_external_prs_not_repeated(self):
+        push = event("fork", repo={"name": "someone/plumbcheck"})
+        pr = event("upstream", type="PullRequestEvent", repo={"name": "external/project"}, payload={"action": "opened", "number": 8})
+        summary = summarise([push, pr], NOW)
+        self.assertEqual(summary["counts"]["pushes"], 0)
+        self.assertNotIn("someone/plumbcheck", render_markdown(summary))
+        self.assertNotIn("external/project", render_markdown(summary))
+        self.assertIn("external/project", render_collaboration(summary))
+
 
 if __name__ == "__main__":
     unittest.main()

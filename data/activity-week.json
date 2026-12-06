@@ -16,6 +16,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -40,6 +41,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -64,6 +66,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -88,12 +91,38 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": 124,
           "merged": null,
           "title": null,
           "head": {
             "ref": "docs/npx-mcp-clients-72"
+          }
+        }
+      }
+    },
+    {
+      "id": "review:6205700116",
+      "public": true,
+      "type": "PullRequestReviewEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-05T20:18:23Z",
+      "payload": {
+        "action": "submitted",
+        "number": 124,
+        "review_id": 6205700116,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
           }
         }
       }
@@ -112,6 +141,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": 126,
           "merged": null,
@@ -123,7 +153,32 @@
       }
     },
     {
-      "id": "22357663265",
+      "id": "review:6205699093",
+      "public": true,
+      "type": "PullRequestReviewEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-05T20:18:09Z",
+      "payload": {
+        "action": "submitted",
+        "number": 126,
+        "review_id": 6205699093,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:85:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -136,12 +191,13 @@
       "payload": {
         "action": "merged",
         "number": 85,
+        "review_id": null,
         "pull_request": {
           "number": 85,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs(readme): add the Product Hunt launch badge",
           "head": {
-            "ref": "docs/product-hunt-launch"
+            "ref": null
           }
         }
       }
@@ -160,6 +216,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -184,6 +241,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -208,6 +266,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -232,6 +291,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -243,7 +303,7 @@
       }
     },
     {
-      "id": "22317668599",
+      "id": "search:plumbnote/plumbcheck:122:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -256,18 +316,19 @@
       "payload": {
         "action": "merged",
         "number": 122,
+        "review_id": null,
         "pull_request": {
           "number": 122,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "Add AI Agents Directory badge to the site footer",
           "head": {
-            "ref": "site/directory-badge"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22317337604",
+      "id": "search:plumbnote/plumbcheck:122:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -280,18 +341,19 @@
       "payload": {
         "action": "opened",
         "number": 122,
+        "review_id": null,
         "pull_request": {
           "number": 122,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add AI Agents Directory badge to the site footer",
           "head": {
-            "ref": "site/directory-badge"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22313971342",
+      "id": "search:e2b-dev/awesome-ai-sdks:468:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -304,12 +366,13 @@
       "payload": {
         "action": "opened",
         "number": 468,
+        "review_id": null,
         "pull_request": {
           "number": 468,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck: tool-call regression tests for AI agents",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -328,6 +391,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -352,6 +416,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -376,6 +441,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -400,6 +466,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -424,6 +491,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -448,30 +516,7 @@
       "payload": {
         "action": null,
         "number": null,
-        "pull_request": {
-          "number": null,
-          "merged": null,
-          "title": null,
-          "head": {
-            "ref": null
-          }
-        }
-      }
-    },
-    {
-      "id": "29287311379",
-      "public": true,
-      "type": "PushEvent",
-      "actor": {
-        "id": 59897014
-      },
-      "repo": {
-        "name": "mayankdhingra02/plumbcheck"
-      },
-      "created_at": "2026-12-04T17:19:09Z",
-      "payload": {
-        "action": null,
-        "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -496,6 +541,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -520,6 +566,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -544,30 +591,7 @@
       "payload": {
         "action": null,
         "number": null,
-        "pull_request": {
-          "number": null,
-          "merged": null,
-          "title": null,
-          "head": {
-            "ref": null
-          }
-        }
-      }
-    },
-    {
-      "id": "29285046795",
-      "public": true,
-      "type": "PushEvent",
-      "actor": {
-        "id": 59897014
-      },
-      "repo": {
-        "name": "mayankdhingra02/plumbcheck"
-      },
-      "created_at": "2026-12-04T17:01:24Z",
-      "payload": {
-        "action": null,
-        "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -592,6 +616,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -616,6 +641,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -640,6 +666,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -664,30 +691,7 @@
       "payload": {
         "action": "created",
         "number": null,
-        "pull_request": {
-          "number": null,
-          "merged": null,
-          "title": null,
-          "head": {
-            "ref": null
-          }
-        }
-      }
-    },
-    {
-      "id": "29257837967",
-      "public": true,
-      "type": "PushEvent",
-      "actor": {
-        "id": 59897014
-      },
-      "repo": {
-        "name": "ayush-patel1/plumbcheck"
-      },
-      "created_at": "2026-12-04T13:33:05Z",
-      "payload": {
-        "action": null,
-        "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -712,6 +716,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -736,6 +741,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -760,6 +766,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -784,6 +791,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -808,6 +816,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -819,7 +828,7 @@
       }
     },
     {
-      "id": "22243134563",
+      "id": "search:beyefendi/awesome-llm-security:120:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -832,12 +841,13 @@
       "payload": {
         "action": "opened",
         "number": 120,
+        "review_id": null,
         "pull_request": {
           "number": 120,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to emerging MCP & Agent Scanners",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -856,6 +866,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -867,7 +878,7 @@
       }
     },
     {
-      "id": "22243114391",
+      "id": "search:talhaanwarch/awesome-llmops-platforms:30:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -880,18 +891,19 @@
       "payload": {
         "action": "opened",
         "number": 30,
+        "review_id": null,
         "pull_request": {
           "number": 30,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Evaluation and testing",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22243001134",
+      "id": "search:tugkanboz/awesome-ai-testing:217:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -904,18 +916,19 @@
       "payload": {
         "action": "opened",
         "number": 217,
+        "review_id": null,
         "pull_request": {
           "number": 217,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add: PlumbCheck",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22218029581",
+      "id": "search:toolsdk-ai/toolsdk-mcp-registry:1779:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -928,18 +941,19 @@
       "payload": {
         "action": "merged",
         "number": 1779,
+        "review_id": null,
         "pull_request": {
           "number": 1779,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "Add PlumbCheck MCP server",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22216664022",
+      "id": "search:Jenqyang/Awesome-AI-Agents:908:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -952,12 +966,13 @@
       "payload": {
         "action": "merged",
         "number": 908,
+        "review_id": null,
         "pull_request": {
           "number": 908,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "Add PlumbCheck to Benchmark/Evaluator",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -976,6 +991,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1000,6 +1016,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1024,6 +1041,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1048,6 +1066,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1072,6 +1091,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1096,6 +1116,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1120,6 +1141,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1144,6 +1166,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1168,6 +1191,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1192,6 +1216,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1216,6 +1241,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1240,6 +1266,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1264,6 +1291,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1288,6 +1316,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1312,6 +1341,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1336,6 +1366,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1360,6 +1391,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1384,6 +1416,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1408,6 +1441,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1432,6 +1466,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1456,6 +1491,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1480,6 +1516,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1504,6 +1541,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1528,6 +1566,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1552,6 +1591,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1576,6 +1616,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1600,6 +1641,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1624,6 +1666,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1648,6 +1691,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1672,6 +1716,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1696,6 +1741,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1720,6 +1766,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1744,6 +1791,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1768,6 +1816,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1792,6 +1841,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1816,6 +1866,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1840,6 +1891,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1864,6 +1916,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1888,6 +1941,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1912,6 +1966,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1936,6 +1991,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1960,6 +2016,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -1984,6 +2041,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2008,6 +2066,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2032,6 +2091,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2056,6 +2116,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2080,6 +2141,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2104,6 +2166,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2128,6 +2191,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2152,6 +2216,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2176,6 +2241,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2200,6 +2266,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2224,6 +2291,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2248,6 +2316,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2272,6 +2341,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2296,6 +2366,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2320,6 +2391,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2344,6 +2416,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2368,6 +2441,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2392,6 +2466,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2416,6 +2491,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2440,6 +2516,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2464,6 +2541,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2488,6 +2566,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2512,6 +2591,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2536,6 +2616,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2560,6 +2641,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2584,6 +2666,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2608,6 +2691,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2632,6 +2716,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2656,6 +2741,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2680,6 +2766,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2704,6 +2791,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2728,6 +2816,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2752,6 +2841,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2776,6 +2866,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2800,6 +2891,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2824,6 +2916,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2848,6 +2941,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2872,6 +2966,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2896,6 +2991,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2920,6 +3016,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2944,6 +3041,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2968,6 +3066,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -2992,6 +3091,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3016,6 +3116,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3040,6 +3141,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3064,6 +3166,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3088,6 +3191,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3112,6 +3216,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3136,6 +3241,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3160,6 +3266,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3184,6 +3291,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3208,6 +3316,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3232,6 +3341,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3256,6 +3366,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3280,6 +3391,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3304,6 +3416,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3328,6 +3441,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3352,6 +3466,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3376,6 +3491,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3400,6 +3516,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3424,6 +3541,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3448,6 +3566,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3472,6 +3591,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3496,6 +3616,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3520,6 +3641,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3544,6 +3666,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3568,6 +3691,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3592,6 +3716,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3616,6 +3741,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3640,6 +3766,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3664,6 +3791,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3688,6 +3816,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3712,6 +3841,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3736,6 +3866,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3747,7 +3878,7 @@
       }
     },
     {
-      "id": "22183918962",
+      "id": "search:plumbnote/plumbcheck:85:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -3760,18 +3891,44 @@
       "payload": {
         "action": "opened",
         "number": 85,
+        "review_id": null,
         "pull_request": {
           "number": 85,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "docs(readme): add the Product Hunt launch badge",
           "head": {
-            "ref": "docs/product-hunt-launch"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22178607187",
+      "id": "search:TensorBlock/awesome-mcp-servers:7835:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "TensorBlock/awesome-mcp-servers"
+      },
+      "created_at": "2026-12-03T20:06:29Z",
+      "payload": {
+        "action": "merged",
+        "number": 7835,
+        "review_id": null,
+        "pull_request": {
+          "number": 7835,
+          "merged": true,
+          "title": "Add PlumbCheck to Code Analysis & Quality",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:84:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -3784,18 +3941,19 @@
       "payload": {
         "action": "merged",
         "number": 84,
+        "review_id": null,
         "pull_request": {
           "number": 84,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "chore(release): 1.3.2",
           "head": {
-            "ref": "release/1.3.2"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22177851107",
+      "id": "search:toolsdk-ai/toolsdk-mcp-registry:1779:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -3808,12 +3966,13 @@
       "payload": {
         "action": "opened",
         "number": 1779,
+        "review_id": null,
         "pull_request": {
           "number": 1779,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck MCP server",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -3832,6 +3991,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3856,6 +4016,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3867,7 +4028,7 @@
       }
     },
     {
-      "id": "22177124581",
+      "id": "search:plumbnote/plumbcheck:84:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -3880,18 +4041,19 @@
       "payload": {
         "action": "opened",
         "number": 84,
+        "review_id": null,
         "pull_request": {
           "number": 84,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "chore(release): 1.3.2",
           "head": {
-            "ref": "release/1.3.2"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22175835312",
+      "id": "search:Puliczek/awesome-mcp-security:511:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -3904,12 +4066,13 @@
       "payload": {
         "action": "opened",
         "number": 511,
+        "review_id": null,
         "pull_request": {
           "number": 511,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add article: prompt injections in tool results benchmark",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -3928,6 +4091,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3952,6 +4116,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3976,6 +4141,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -3987,7 +4153,7 @@
       }
     },
     {
-      "id": "22163947749",
+      "id": "search:plumbnote/plumbcheck:82:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4000,12 +4166,13 @@
       "payload": {
         "action": "merged",
         "number": 82,
+        "review_id": null,
         "pull_request": {
           "number": 82,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "chore: npm keywords and PyPI classifiers for discoverability",
           "head": {
-            "ref": "chore/package-discoverability"
+            "ref": null
           }
         }
       }
@@ -4024,6 +4191,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4035,7 +4203,7 @@
       }
     },
     {
-      "id": "22153905402",
+      "id": "search:plumbnote/plumbcheck:82:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4048,18 +4216,19 @@
       "payload": {
         "action": "opened",
         "number": 82,
+        "review_id": null,
         "pull_request": {
           "number": 82,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "chore: npm keywords and PyPI classifiers for discoverability",
           "head": {
-            "ref": "chore/package-discoverability"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22153708705",
+      "id": "search:yzfly/Awesome-MCP-ZH:1299:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4072,12 +4241,13 @@
       "payload": {
         "action": "opened",
         "number": 1299,
+        "review_id": null,
         "pull_request": {
           "number": 1299,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "新增 PlumbCheck 到 💻 开发与代码执行",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -4096,6 +4266,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4107,7 +4278,7 @@
       }
     },
     {
-      "id": "22153586276",
+      "id": "search:ZoranPandovski/awesome-testing-tools:244:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4120,18 +4291,19 @@
       "payload": {
         "action": "opened",
         "number": 244,
+        "review_id": null,
         "pull_request": {
           "number": 244,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Automated Testing Tools",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22153498355",
+      "id": "search:ai-for-developers/awesome-ai-coding-tools:1508:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4144,12 +4316,13 @@
       "payload": {
         "action": "opened",
         "number": 1508,
+        "review_id": null,
         "pull_request": {
           "number": 1508,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Testing and QA",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -4168,6 +4341,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4192,6 +4366,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4216,6 +4391,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4240,6 +4416,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4264,6 +4441,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4275,7 +4453,7 @@
       }
     },
     {
-      "id": "22145907769",
+      "id": "search:plumbnote/plumbcheck:81:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4288,18 +4466,19 @@
       "payload": {
         "action": "merged",
         "number": 81,
+        "review_id": null,
         "pull_request": {
           "number": 81,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: npx client section in the project's voice",
           "head": {
-            "ref": "docs/integration-wording"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22144910498",
+      "id": "search:plumbnote/plumbcheck:81:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4312,12 +4491,13 @@
       "payload": {
         "action": "opened",
         "number": 81,
+        "review_id": null,
         "pull_request": {
           "number": 81,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "docs: npx client section in the project's voice",
           "head": {
-            "ref": "docs/integration-wording"
+            "ref": null
           }
         }
       }
@@ -4336,6 +4516,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4347,7 +4528,7 @@
       }
     },
     {
-      "id": "22146327249",
+      "id": "search:plumbnote/plumbstudio:13:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4360,12 +4541,13 @@
       "payload": {
         "action": "merged",
         "number": 13,
+        "review_id": null,
         "pull_request": {
           "number": 13,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
-            "ref": "docs/more-from-plumbnote"
+            "ref": null
           }
         }
       }
@@ -4384,6 +4566,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4395,7 +4578,7 @@
       }
     },
     {
-      "id": "22144790085",
+      "id": "search:plumbnote/plumbscout:10:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4408,12 +4591,13 @@
       "payload": {
         "action": "merged",
         "number": 10,
+        "review_id": null,
         "pull_request": {
           "number": 10,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
-            "ref": "docs/more-from-plumbnote"
+            "ref": null
           }
         }
       }
@@ -4432,6 +4616,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4443,7 +4628,7 @@
       }
     },
     {
-      "id": "22144799980",
+      "id": "search:plumbnote/plumbgate:16:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4456,18 +4641,19 @@
       "payload": {
         "action": "merged",
         "number": 16,
+        "review_id": null,
         "pull_request": {
           "number": 16,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
-            "ref": "docs/more-from-plumbnote"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22144772309",
+      "id": "search:plumbnote/plumbdoctor:10:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4480,18 +4666,19 @@
       "payload": {
         "action": "merged",
         "number": 10,
+        "review_id": null,
         "pull_request": {
           "number": 10,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
-            "ref": "docs/more-from-plumbnote"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22145542966",
+      "id": "search:plumbnote/plumbcode:10:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4504,12 +4691,13 @@
       "payload": {
         "action": "merged",
         "number": 10,
+        "review_id": null,
         "pull_request": {
           "number": 10,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
-            "ref": "docs/more-from-plumbnote"
+            "ref": null
           }
         }
       }
@@ -4528,6 +4716,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4539,7 +4728,7 @@
       }
     },
     {
-      "id": "22144761833",
+      "id": "search:plumbnote/plumbcheck:80:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4552,12 +4741,13 @@
       "payload": {
         "action": "merged",
         "number": 80,
+        "review_id": null,
         "pull_request": {
           "number": 80,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs(readme): tested-with-PlumbCheck badge",
           "head": {
-            "ref": "docs/tested-badge"
+            "ref": null
           }
         }
       }
@@ -4576,6 +4766,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4587,7 +4778,7 @@
       }
     },
     {
-      "id": "22146466282",
+      "id": "search:plumbnote/plumbcheck:79:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4600,12 +4791,13 @@
       "payload": {
         "action": "merged",
         "number": 79,
+        "review_id": null,
         "pull_request": {
           "number": 79,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs(site): tool-safety benchmark blog post",
           "head": {
-            "ref": "content/tool-safety-post"
+            "ref": null
           }
         }
       }
@@ -4624,6 +4816,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4648,6 +4841,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4672,6 +4866,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4696,6 +4891,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4720,6 +4916,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4744,6 +4941,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4768,6 +4966,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4792,6 +4991,7 @@
       "payload": {
         "action": "closed",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4816,6 +5016,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4840,6 +5041,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4851,7 +5053,7 @@
       }
     },
     {
-      "id": "22143167725",
+      "id": "search:plumbnote/plumbcheck:80:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4864,18 +5066,19 @@
       "payload": {
         "action": "opened",
         "number": 80,
+        "review_id": null,
         "pull_request": {
           "number": 80,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "docs(readme): tested-with-PlumbCheck badge",
           "head": {
-            "ref": "docs/tested-badge"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22142953525",
+      "id": "search:vonzosten/awesome-LangGraph:161:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4888,12 +5091,13 @@
       "payload": {
         "action": "opened",
         "number": 161,
+        "review_id": null,
         "pull_request": {
           "number": 161,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Developer Tools",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -4912,6 +5116,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -4923,7 +5128,7 @@
       }
     },
     {
-      "id": "22142855301",
+      "id": "search:EndoTheDev/Awesome-Ollama:208:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4936,18 +5141,19 @@
       "payload": {
         "action": "opened",
         "number": 208,
+        "review_id": null,
         "pull_request": {
           "number": 208,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Model Evaluation and Testing Tools",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
     },
     {
-      "id": "22142723604",
+      "id": "search:vstorm-co/awesome-pydantic-ai:38:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -4960,12 +5166,13 @@
       "payload": {
         "action": "opened",
         "number": 38,
+        "review_id": null,
         "pull_request": {
           "number": 38,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Frameworks & Libraries",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -4984,6 +5191,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5008,6 +5216,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5019,7 +5228,7 @@
       }
     },
     {
-      "id": "22142155859",
+      "id": "search:plumbnote/plumbcheck:79:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -5032,12 +5241,13 @@
       "payload": {
         "action": "opened",
         "number": 79,
+        "review_id": null,
         "pull_request": {
           "number": 79,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "docs(site): tool-safety benchmark blog post",
           "head": {
-            "ref": "content/tool-safety-post"
+            "ref": null
           }
         }
       }
@@ -5056,6 +5266,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5067,7 +5278,7 @@
       }
     },
     {
-      "id": "22138097729",
+      "id": "search:atinfo/awesome-test-automation:658:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -5080,12 +5291,13 @@
       "payload": {
         "action": "opened",
         "number": 658,
+        "review_id": null,
         "pull_request": {
           "number": 658,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to JavaScript mock frameworks",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -5104,6 +5316,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5128,6 +5341,7 @@
       "payload": {
         "action": "opened",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5139,7 +5353,7 @@
       }
     },
     {
-      "id": "22137925012",
+      "id": "search:TensorBlock/awesome-mcp-servers:7835:opened",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -5152,12 +5366,13 @@
       "payload": {
         "action": "opened",
         "number": 7835,
+        "review_id": null,
         "pull_request": {
           "number": 7835,
-          "merged": null,
-          "title": null,
+          "merged": false,
+          "title": "Add PlumbCheck to Code Analysis & Quality",
           "head": {
-            "ref": "add-plumbcheck"
+            "ref": null
           }
         }
       }
@@ -5176,6 +5391,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5200,6 +5416,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5224,6 +5441,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5248,6 +5466,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5272,6 +5491,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5296,6 +5516,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5320,6 +5541,7 @@
       "payload": {
         "action": "labeled",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5331,7 +5553,7 @@
       }
     },
     {
-      "id": "22137337896",
+      "id": "search:plumbnote/plumbcheck:69:merged",
       "public": true,
       "type": "PullRequestEvent",
       "actor": {
@@ -5344,12 +5566,38 @@
       "payload": {
         "action": "merged",
         "number": 69,
+        "review_id": null,
         "pull_request": {
           "number": 69,
-          "merged": null,
-          "title": null,
+          "merged": true,
+          "title": "docs: credit contributors and link NODE_EXTRA_CA_CERTS",
           "head": {
-            "ref": "docs/contributor-followups"
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:69:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-03T13:19:18Z",
+      "payload": {
+        "action": "opened",
+        "number": 69,
+        "review_id": null,
+        "pull_request": {
+          "number": 69,
+          "merged": false,
+          "title": "docs: credit contributors and link NODE_EXTRA_CA_CERTS",
+          "head": {
+            "ref": null
           }
         }
       }
@@ -5368,6 +5616,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5392,6 +5641,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5416,6 +5666,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5440,6 +5691,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5464,6 +5716,7 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5488,6 +5741,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5512,10 +5766,61 @@
       "payload": {
         "action": "created",
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:up-for-grabs/up-for-grabs.net:6546:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "up-for-grabs/up-for-grabs.net"
+      },
+      "created_at": "2026-12-03T08:53:19Z",
+      "payload": {
+        "action": "opened",
+        "number": 6546,
+        "review_id": null,
+        "pull_request": {
+          "number": 6546,
+          "merged": false,
+          "title": "Add PlumbCheck",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:MunGell/awesome-for-beginners:2205:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "MunGell/awesome-for-beginners"
+      },
+      "created_at": "2026-12-03T08:52:42Z",
+      "payload": {
+        "action": "opened",
+        "number": 2205,
+        "review_id": null,
+        "pull_request": {
+          "number": 2205,
+          "merged": false,
+          "title": "Add PlumbCheck to JavaScript",
           "head": {
             "ref": null
           }
@@ -5536,10 +5841,36 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:ollama/ollama:20118:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "ollama/ollama"
+      },
+      "created_at": "2026-12-03T08:52:27Z",
+      "payload": {
+        "action": "opened",
+        "number": 20118,
+        "review_id": null,
+        "pull_request": {
+          "number": 20118,
+          "merged": false,
+          "title": "Add PlumbCheck to community integrations",
           "head": {
             "ref": null
           }
@@ -5560,10 +5891,36 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:Joe-B-Security/awesome-prompt-injection:141:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "Joe-B-Security/awesome-prompt-injection"
+      },
+      "created_at": "2026-12-03T08:52:01Z",
+      "payload": {
+        "action": "opened",
+        "number": 141,
+        "review_id": null,
+        "pull_request": {
+          "number": 141,
+          "merged": false,
+          "title": "Add PlumbCheck to Tools",
           "head": {
             "ref": null
           }
@@ -5584,10 +5941,36 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:Jenqyang/Awesome-AI-Agents:908:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "Jenqyang/Awesome-AI-Agents"
+      },
+      "created_at": "2026-12-03T08:51:47Z",
+      "payload": {
+        "action": "opened",
+        "number": 908,
+        "review_id": null,
+        "pull_request": {
+          "number": 908,
+          "merged": false,
+          "title": "Add PlumbCheck to Benchmark/Evaluator",
           "head": {
             "ref": null
           }
@@ -5608,10 +5991,111 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:punkpeye/awesome-mcp-servers:21563:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "punkpeye/awesome-mcp-servers"
+      },
+      "created_at": "2026-12-03T08:03:05Z",
+      "payload": {
+        "action": "opened",
+        "number": 21563,
+        "review_id": null,
+        "pull_request": {
+          "number": 21563,
+          "merged": false,
+          "title": "Add stepan4002/plumbcheck to Developer Tools",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:68:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-03T08:00:52Z",
+      "payload": {
+        "action": "merged",
+        "number": 68,
+        "review_id": null,
+        "pull_request": {
+          "number": 68,
+          "merged": true,
+          "title": "docs: Glama MCP listing badge and link",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:68:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-03T07:57:46Z",
+      "payload": {
+        "action": "opened",
+        "number": 68,
+        "review_id": null,
+        "pull_request": {
+          "number": 68,
+          "merged": false,
+          "title": "docs: Glama MCP listing badge and link",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:TheJambo/awesome-testing:465:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "TheJambo/awesome-testing"
+      },
+      "created_at": "2026-12-02T23:04:27Z",
+      "payload": {
+        "action": "merged",
+        "number": 465,
+        "review_id": null,
+        "pull_request": {
+          "number": 465,
+          "merged": true,
+          "title": "Add PlumbCheck to AI & LLM Testing",
           "head": {
             "ref": null
           }
@@ -5632,10 +6116,186 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:53:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T23:04:10Z",
+      "payload": {
+        "action": "merged",
+        "number": 53,
+        "review_id": null,
+        "pull_request": {
+          "number": 53,
+          "merged": true,
+          "title": "release: 1.3.1 - MCP Registry entry and `plumbcheck control`",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:ottosulin/awesome-ai-security:782:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "ottosulin/awesome-ai-security"
+      },
+      "created_at": "2026-12-02T23:02:20Z",
+      "payload": {
+        "action": "opened",
+        "number": 782,
+        "review_id": null,
+        "pull_request": {
+          "number": 782,
+          "merged": false,
+          "title": "Add PlumbCheck to Agentic AI & MCP Attack Tools",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:jamesmurdza/awesome-ai-devtools:1590:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "jamesmurdza/awesome-ai-devtools"
+      },
+      "created_at": "2026-12-02T23:02:16Z",
+      "payload": {
+        "action": "opened",
+        "number": 1590,
+        "review_id": null,
+        "pull_request": {
+          "number": 1590,
+          "merged": false,
+          "title": "Add PlumbCheck to CI/CD & Testing Automation",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:TheJambo/awesome-testing:465:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "TheJambo/awesome-testing"
+      },
+      "created_at": "2026-12-02T23:02:11Z",
+      "payload": {
+        "action": "opened",
+        "number": 465,
+        "review_id": null,
+        "pull_request": {
+          "number": 465,
+          "merged": false,
+          "title": "Add PlumbCheck to AI & LLM Testing",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbdoctor:10:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbdoctor"
+      },
+      "created_at": "2026-12-02T22:59:21Z",
+      "payload": {
+        "action": "opened",
+        "number": 10,
+        "review_id": null,
+        "pull_request": {
+          "number": 10,
+          "merged": false,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:10:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-12-02T22:59:13Z",
+      "payload": {
+        "action": "opened",
+        "number": 10,
+        "review_id": null,
+        "pull_request": {
+          "number": 10,
+          "merged": false,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbscout:10:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-12-02T22:59:04Z",
+      "payload": {
+        "action": "opened",
+        "number": 10,
+        "review_id": null,
+        "pull_request": {
+          "number": 10,
+          "merged": false,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
             "ref": null
           }
@@ -5656,10 +6316,61 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:16:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-12-02T22:58:55Z",
+      "payload": {
+        "action": "opened",
+        "number": 16,
+        "review_id": null,
+        "pull_request": {
+          "number": 16,
+          "merged": false,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:13:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-02T22:58:46Z",
+      "payload": {
+        "action": "opened",
+        "number": 13,
+        "review_id": null,
+        "pull_request": {
+          "number": 13,
+          "merged": false,
+          "title": "docs: link PlumbCheck under More from Plumbnote",
           "head": {
             "ref": null
           }
@@ -5680,6 +6391,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5704,10 +6416,86 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:53:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T22:52:02Z",
+      "payload": {
+        "action": "opened",
+        "number": 53,
+        "review_id": null,
+        "pull_request": {
+          "number": 53,
+          "merged": false,
+          "title": "release: 1.3.1 - MCP Registry entry and `plumbcheck control`",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:52:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T22:39:28Z",
+      "payload": {
+        "action": "merged",
+        "number": 52,
+        "review_id": null,
+        "pull_request": {
+          "number": 52,
+          "merged": true,
+          "title": "fix(release): don't fail the release when the tag ruleset blocks moving v1",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:52:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T22:36:21Z",
+      "payload": {
+        "action": "opened",
+        "number": 52,
+        "review_id": null,
+        "pull_request": {
+          "number": 52,
+          "merged": false,
+          "title": "fix(release): don't fail the release when the tag ruleset blocks moving v1",
           "head": {
             "ref": null
           }
@@ -5728,10 +6516,61 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:51:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T21:05:13Z",
+      "payload": {
+        "action": "merged",
+        "number": 51,
+        "review_id": null,
+        "pull_request": {
+          "number": 51,
+          "merged": true,
+          "title": "release: 1.3.0",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:51:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T20:55:19Z",
+      "payload": {
+        "action": "opened",
+        "number": 51,
+        "review_id": null,
+        "pull_request": {
+          "number": 51,
+          "merged": false,
+          "title": "release: 1.3.0",
           "head": {
             "ref": null
           }
@@ -5752,6 +6591,7 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
@@ -5776,10 +6616,36 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:50:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T20:36:55Z",
+      "payload": {
+        "action": "merged",
+        "number": 50,
+        "review_id": null,
+        "pull_request": {
+          "number": 50,
+          "merged": true,
+          "title": "feat(mcp): plumbcheck_get_reference + field-level validation paths",
           "head": {
             "ref": null
           }
@@ -5800,10 +6666,86 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:49:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T20:29:31Z",
+      "payload": {
+        "action": "merged",
+        "number": 49,
+        "review_id": null,
+        "pull_request": {
+          "number": 49,
+          "merged": true,
+          "title": "fix(control): start the desktop app outside a Store app's container",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:50:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T20:28:04Z",
+      "payload": {
+        "action": "opened",
+        "number": 50,
+        "review_id": null,
+        "pull_request": {
+          "number": 50,
+          "merged": false,
+          "title": "feat(mcp): plumbcheck_get_reference + field-level validation paths",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:49:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T20:16:06Z",
+      "payload": {
+        "action": "opened",
+        "number": 49,
+        "review_id": null,
+        "pull_request": {
+          "number": 49,
+          "merged": false,
+          "title": "fix(control): start the desktop app outside a Store app's container",
           "head": {
             "ref": null
           }
@@ -5824,10 +6766,36 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:48:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T19:31:59Z",
+      "payload": {
+        "action": "merged",
+        "number": 48,
+        "review_id": null,
+        "pull_request": {
+          "number": 48,
+          "merged": true,
+          "title": "feat: one-click assistant connection with a self-contained MCP runtime",
           "head": {
             "ref": null
           }
@@ -5848,10 +6816,1511 @@
       "payload": {
         "action": null,
         "number": null,
+        "review_id": null,
         "pull_request": {
           "number": null,
           "merged": null,
           "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:48:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-12-02T07:44:35Z",
+      "payload": {
+        "action": "opened",
+        "number": 48,
+        "review_id": null,
+        "pull_request": {
+          "number": 48,
+          "merged": false,
+          "title": "feat: one-click assistant connection with a self-contained MCP runtime",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:15:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-12-01T15:15:32Z",
+      "payload": {
+        "action": "merged",
+        "number": 15,
+        "review_id": null,
+        "pull_request": {
+          "number": 15,
+          "merged": true,
+          "title": "fix: v1.1.1 — PyPI trusted publishing, installer PATH fix, README for PyPI",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:11:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-01T15:05:07Z",
+      "payload": {
+        "action": "merged",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": true,
+          "title": "feat(v1.2): Workspace Backup/Restore, Global Search & Pre-Publish Review Checklist",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:12:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-01T15:05:05Z",
+      "payload": {
+        "action": "merged",
+        "number": 12,
+        "review_id": null,
+        "pull_request": {
+          "number": 12,
+          "merged": true,
+          "title": "release: PlumbStudio v1.1.0 (verified one-line installers, launch README)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:15:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-12-01T14:44:19Z",
+      "payload": {
+        "action": "opened",
+        "number": 15,
+        "review_id": null,
+        "pull_request": {
+          "number": 15,
+          "merged": false,
+          "title": "fix: v1.1.1 — PyPI trusted publishing, installer PATH fix, README for PyPI",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbscout:5:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-12-01T14:39:56Z",
+      "payload": {
+        "action": "merged",
+        "number": 5,
+        "review_id": null,
+        "pull_request": {
+          "number": 5,
+          "merged": true,
+          "title": "feat: v1.1.0 — scheduled watch, webhooks, alert rules, one-line installers, promo-ready README",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbdoctor:9:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbdoctor"
+      },
+      "created_at": "2026-12-01T14:39:51Z",
+      "payload": {
+        "action": "opened",
+        "number": 9,
+        "review_id": null,
+        "pull_request": {
+          "number": 9,
+          "merged": false,
+          "title": "fix(gui): don't crash on a bad trace argument; release 1.1.1",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:9:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-12-01T07:39:14Z",
+      "payload": {
+        "action": "merged",
+        "number": 9,
+        "review_id": null,
+        "pull_request": {
+          "number": 9,
+          "merged": true,
+          "title": "ci(release): fix wheel smoke test (pytest missing in isolated venv)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbdoctor:5:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbdoctor"
+      },
+      "created_at": "2026-12-01T00:01:59Z",
+      "payload": {
+        "action": "merged",
+        "number": 5,
+        "review_id": null,
+        "pull_request": {
+          "number": 5,
+          "merged": true,
+          "title": "PlumbDoctor 1.1.0: live provider sync, one-line installers, launch-ready repo",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:9:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-11-30T22:32:32Z",
+      "payload": {
+        "action": "opened",
+        "number": 9,
+        "review_id": null,
+        "pull_request": {
+          "number": 9,
+          "merged": false,
+          "title": "ci(release): fix wheel smoke test (pytest missing in isolated venv)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:8:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-11-30T22:28:43Z",
+      "payload": {
+        "action": "merged",
+        "number": 8,
+        "review_id": null,
+        "pull_request": {
+          "number": 8,
+          "merged": true,
+          "title": "v1.1.0: one-line installers, installer CI, README polish",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:11:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-11-30T22:19:56Z",
+      "payload": {
+        "action": "merged",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": true,
+          "title": "feat: v1.1.0 — one-line installers, simulate/diff CLI, repo polish",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:12:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-11-30T22:18:25Z",
+      "payload": {
+        "action": "merged",
+        "number": 12,
+        "review_id": null,
+        "pull_request": {
+          "number": 12,
+          "merged": true,
+          "title": "PC-REL-110: v1.1.0 release bump",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:12:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-11-30T22:14:38Z",
+      "payload": {
+        "action": "opened",
+        "number": 12,
+        "review_id": null,
+        "pull_request": {
+          "number": 12,
+          "merged": false,
+          "title": "PC-REL-110: v1.1.0 release bump",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:11:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-11-30T22:08:09Z",
+      "payload": {
+        "action": "merged",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": true,
+          "title": "PC-REL-110 Release 1.1.0 Qt deleted-widget fix",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:11:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-11-30T21:58:37Z",
+      "payload": {
+        "action": "opened",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": false,
+          "title": "PC-REL-110 Release 1.1.0 Qt deleted-widget fix",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:8:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-11-30T21:54:16Z",
+      "payload": {
+        "action": "opened",
+        "number": 8,
+        "review_id": null,
+        "pull_request": {
+          "number": 8,
+          "merged": false,
+          "title": "v1.1.0: one-line installers, installer CI, README polish",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:11:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-11-30T21:48:50Z",
+      "payload": {
+        "action": "opened",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": false,
+          "title": "feat: v1.1.0 — one-line installers, simulate/diff CLI, repo polish",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:7:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-11-30T21:46:04Z",
+      "payload": {
+        "action": "merged",
+        "number": 7,
+        "review_id": null,
+        "pull_request": {
+          "number": 7,
+          "merged": true,
+          "title": "feat: Milestone C — plumbcode doctor, ledger report & pre/post-handover hooks",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbscout:5:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-11-30T21:35:28Z",
+      "payload": {
+        "action": "opened",
+        "number": 5,
+        "review_id": null,
+        "pull_request": {
+          "number": 5,
+          "merged": false,
+          "title": "feat: v1.1.0 — scheduled watch, webhooks, alert rules, one-line installers, promo-ready README",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:12:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-11-30T21:28:38Z",
+      "payload": {
+        "action": "opened",
+        "number": 12,
+        "review_id": null,
+        "pull_request": {
+          "number": 12,
+          "merged": false,
+          "title": "release: PlumbStudio v1.1.0 (verified one-line installers, launch README)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:11:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-11-30T21:05:09Z",
+      "payload": {
+        "action": "opened",
+        "number": 11,
+        "review_id": null,
+        "pull_request": {
+          "number": 11,
+          "merged": false,
+          "title": "feat(v1.2): Workspace Backup/Restore, Global Search & Pre-Publish Review Checklist",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:10:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-11-30T21:01:18Z",
+      "payload": {
+        "action": "merged",
+        "number": 10,
+        "review_id": null,
+        "pull_request": {
+          "number": 10,
+          "merged": true,
+          "title": "feat(v1.2): A/B Copy Variant Comparator, Link/UTM & Channel-Limit Hygiene One-Click Fixes",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:SchemaStore/schemastore:6753:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "SchemaStore/schemastore"
+      },
+      "created_at": "2026-11-30T16:34:32Z",
+      "payload": {
+        "action": "merged",
+        "number": 6753,
+        "review_id": null,
+        "pull_request": {
+          "number": 6753,
+          "merged": true,
+          "title": "Add PlumbCheck contract schema (self-hosted)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:46:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:54:20Z",
+      "payload": {
+        "action": "merged",
+        "number": 46,
+        "review_id": null,
+        "pull_request": {
+          "number": 46,
+          "merged": true,
+          "title": "fix(release): exact-match lookup for the v1 tag",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:46:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:51:30Z",
+      "payload": {
+        "action": "opened",
+        "number": 46,
+        "review_id": null,
+        "pull_request": {
+          "number": 46,
+          "merged": false,
+          "title": "fix(release): exact-match lookup for the v1 tag",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:45:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:44:50Z",
+      "payload": {
+        "action": "merged",
+        "number": 45,
+        "review_id": null,
+        "pull_request": {
+          "number": 45,
+          "merged": true,
+          "title": "fix(release): invalid YAML in release.yml; parse workflows in CI",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:45:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:41:35Z",
+      "payload": {
+        "action": "opened",
+        "number": 45,
+        "review_id": null,
+        "pull_request": {
+          "number": 45,
+          "merged": false,
+          "title": "fix(release): invalid YAML in release.yml; parse workflows in CI",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:43:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:40:27Z",
+      "payload": {
+        "action": "merged",
+        "number": 43,
+        "review_id": null,
+        "pull_request": {
+          "number": 43,
+          "merged": true,
+          "title": "Release 1.2.0: Python package, eval fix, benchmark results",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:44:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:12:08Z",
+      "payload": {
+        "action": "merged",
+        "number": 44,
+        "review_id": null,
+        "pull_request": {
+          "number": 44,
+          "merged": true,
+          "title": "docs: launch-ready README, code of conduct, Action pinned to @v1",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:44:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T15:05:47Z",
+      "payload": {
+        "action": "opened",
+        "number": 44,
+        "review_id": null,
+        "pull_request": {
+          "number": 44,
+          "merged": false,
+          "title": "docs: launch-ready README, code of conduct, Action pinned to @v1",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:43:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T14:19:18Z",
+      "payload": {
+        "action": "opened",
+        "number": 43,
+        "review_id": null,
+        "pull_request": {
+          "number": 43,
+          "merged": false,
+          "title": "Release 1.2.0: Python package, eval fix, benchmark results",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:tensorchord/Awesome-LLMOps:1329:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "tensorchord/Awesome-LLMOps"
+      },
+      "created_at": "2026-11-30T14:15:17Z",
+      "payload": {
+        "action": "opened",
+        "number": 1329,
+        "review_id": null,
+        "pull_request": {
+          "number": 1329,
+          "merged": false,
+          "title": "Add PlumbCheck to Frameworks for LLM security",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:punkpeye/awesome-mcp-devtools:510:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "punkpeye/awesome-mcp-devtools"
+      },
+      "created_at": "2026-11-30T14:13:53Z",
+      "payload": {
+        "action": "opened",
+        "number": 510,
+        "review_id": null,
+        "pull_request": {
+          "number": 510,
+          "merged": false,
+          "title": "Add PlumbCheck to Testing Tools",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:SchemaStore/schemastore:6753:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "SchemaStore/schemastore"
+      },
+      "created_at": "2026-11-30T14:11:56Z",
+      "payload": {
+        "action": "opened",
+        "number": 6753,
+        "review_id": null,
+        "pull_request": {
+          "number": 6753,
+          "merged": false,
+          "title": "Add PlumbCheck contract schema (self-hosted)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:42:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T14:09:29Z",
+      "payload": {
+        "action": "merged",
+        "number": 42,
+        "review_id": null,
+        "pull_request": {
+          "number": 42,
+          "merged": true,
+          "title": "feat(python): pip package, CrewAI and AutoGen adapters, record_agent",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:42:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T13:59:55Z",
+      "payload": {
+        "action": "opened",
+        "number": 42,
+        "review_id": null,
+        "pull_request": {
+          "number": 42,
+          "merged": false,
+          "title": "feat(python): pip package, CrewAI and AutoGen adapters, record_agent",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:10:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-11-30T11:07:01Z",
+      "payload": {
+        "action": "merged",
+        "number": 10,
+        "review_id": null,
+        "pull_request": {
+          "number": 10,
+          "merged": true,
+          "title": "feat: command palette, theme sync, diagnostics bundle, tray (v1.1 milestone C)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:41:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:48:01Z",
+      "payload": {
+        "action": "merged",
+        "number": 41,
+        "review_id": null,
+        "pull_request": {
+          "number": 41,
+          "merged": true,
+          "title": "Release 1.1.0",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:41:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:40:43Z",
+      "payload": {
+        "action": "opened",
+        "number": 41,
+        "review_id": null,
+        "pull_request": {
+          "number": 41,
+          "merged": false,
+          "title": "Release 1.1.0",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:40:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:36:49Z",
+      "payload": {
+        "action": "merged",
+        "number": 40,
+        "review_id": null,
+        "pull_request": {
+          "number": 40,
+          "merged": true,
+          "title": "feat: in-browser playground + Pages site built from main",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:39:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:35:01Z",
+      "payload": {
+        "action": "merged",
+        "number": 39,
+        "review_id": null,
+        "pull_request": {
+          "number": 39,
+          "merged": true,
+          "title": "feat: framework adapters (AI SDK, OpenAI Agents, LangChain/LangGraph, Mastra, LlamaIndex, Pydantic AI, smolagents)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:38:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:34:49Z",
+      "payload": {
+        "action": "merged",
+        "number": 38,
+        "review_id": null,
+        "pull_request": {
+          "number": 38,
+          "merged": true,
+          "title": "feat: record real runs, attack pack, model eval, explanations everywhere, PR comments",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:40:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:33:58Z",
+      "payload": {
+        "action": "opened",
+        "number": 40,
+        "review_id": null,
+        "pull_request": {
+          "number": 40,
+          "merged": false,
+          "title": "feat: in-browser playground + Pages site built from main",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:39:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:27:30Z",
+      "payload": {
+        "action": "opened",
+        "number": 39,
+        "review_id": null,
+        "pull_request": {
+          "number": 39,
+          "merged": false,
+          "title": "feat: framework adapters (AI SDK, OpenAI Agents, LangChain/LangGraph, Mastra, LlamaIndex, Pydantic AI, smolagents)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:38:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T09:12:23Z",
+      "payload": {
+        "action": "opened",
+        "number": 38,
+        "review_id": null,
+        "pull_request": {
+          "number": 38,
+          "merged": false,
+          "title": "feat: record real runs, attack pack, model eval, explanations everywhere, PR comments",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:37:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:45:40Z",
+      "payload": {
+        "action": "merged",
+        "number": 37,
+        "review_id": null,
+        "pull_request": {
+          "number": 37,
+          "merged": true,
+          "title": "docs(changelog): Unreleased entries for #32–#36",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:36:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:45:13Z",
+      "payload": {
+        "action": "merged",
+        "number": 36,
+        "review_id": null,
+        "pull_request": {
+          "number": 36,
+          "merged": true,
+          "title": "docs(readme): sharper pitch, why-grid, quick start and new screenshots",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:35:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:45:01Z",
+      "payload": {
+        "action": "merged",
+        "number": 35,
+        "review_id": null,
+        "pull_request": {
+          "number": 35,
+          "merged": true,
+          "title": "chore: discussion templates, dev container, guide link",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:34:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:44:48Z",
+      "payload": {
+        "action": "merged",
+        "number": 34,
+        "review_id": null,
+        "pull_request": {
+          "number": 34,
+          "merged": true,
+          "title": "feat(cli): plumbcheck init — starter contract + CI workflow in one command",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:33:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:44:35Z",
+      "payload": {
+        "action": "merged",
+        "number": 33,
+        "review_id": null,
+        "pull_request": {
+          "number": 33,
+          "merged": true,
+          "title": "ci: daily triage bot for issues, PRs and discussions",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:32:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:44:22Z",
+      "payload": {
+        "action": "merged",
+        "number": 32,
+        "review_id": null,
+        "pull_request": {
+          "number": 32,
+          "merged": true,
+          "title": "feat: GitHub Action + Markdown job-summary reports",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:31:merged",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:43:53Z",
+      "payload": {
+        "action": "merged",
+        "number": 31,
+        "review_id": null,
+        "pull_request": {
+          "number": 31,
+          "merged": true,
+          "title": "feat(ui): redesigned Studio with in-app guide and live guided tours",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:37:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:42:00Z",
+      "payload": {
+        "action": "opened",
+        "number": 37,
+        "review_id": null,
+        "pull_request": {
+          "number": 37,
+          "merged": false,
+          "title": "docs(changelog): Unreleased entries for #32–#36",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:36:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:40:22Z",
+      "payload": {
+        "action": "opened",
+        "number": 36,
+        "review_id": null,
+        "pull_request": {
+          "number": 36,
+          "merged": false,
+          "title": "docs(readme): sharper pitch, why-grid, quick start and new screenshots",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:35:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:38:00Z",
+      "payload": {
+        "action": "opened",
+        "number": 35,
+        "review_id": null,
+        "pull_request": {
+          "number": 35,
+          "merged": false,
+          "title": "chore: discussion templates, dev container, guide link",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:34:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:36:51Z",
+      "payload": {
+        "action": "opened",
+        "number": 34,
+        "review_id": null,
+        "pull_request": {
+          "number": 34,
+          "merged": false,
+          "title": "feat(cli): plumbcheck init — starter contract + CI workflow in one command",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:33:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:34:18Z",
+      "payload": {
+        "action": "opened",
+        "number": 33,
+        "review_id": null,
+        "pull_request": {
+          "number": 33,
+          "merged": false,
+          "title": "ci: daily triage bot for issues, PRs and discussions",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:32:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:31:31Z",
+      "payload": {
+        "action": "opened",
+        "number": 32,
+        "review_id": null,
+        "pull_request": {
+          "number": 32,
+          "merged": false,
+          "title": "feat: GitHub Action + Markdown job-summary reports",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcheck:31:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcheck"
+      },
+      "created_at": "2026-11-30T08:19:52Z",
+      "payload": {
+        "action": "opened",
+        "number": 31,
+        "review_id": null,
+        "pull_request": {
+          "number": 31,
+          "merged": false,
+          "title": "feat(ui): redesigned Studio with in-app guide and live guided tours",
           "head": {
             "ref": null
           }

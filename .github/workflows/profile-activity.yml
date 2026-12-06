@@ -1,4 +1,4 @@
-name: Refresh public activity
+name: Refresh public profile
 
 on:
   schedule:
@@ -26,20 +26,46 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: plumbnote/plumbcheck
+          ref: 87b8c85fd23faf4db41036df1a516ccb107b3a4b
+          path: .deps/plumbcheck
+          sparse-checkout: |
+            src
+            examples
+          persist-credentials: false
+      - name: Test fixture policy examples
+        id: fixture_tests
+        continue-on-error: true
+        run: node --test tests/test_demo.mjs
       - name: Test public-only filtering and rendering
         run: python3 -m unittest discover -s tests -v
       - name: Refresh the Monday–Saturday work log
+        id: activity
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_activity.py
+      - name: Run real pinned PlumbCheck fixtures
+        run: node scripts/plumbcheck-demo.mjs || python3 scripts/render_scoreboard.py --execution-error
+      - name: Render scoreboard and status artwork
+        run: |
+          python3 scripts/render_scoreboard.py
+          python3 scripts/build_assets.py
       - name: Commit changed profile assets
         run: |
-          git add README.md data/activity-week.json
+          git add README.md data/activity-week.json data/scoreboard.json assets/
           if git diff --cached --quiet; then
             echo "The profile is already up to date."
             exit 0
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'chore: refresh public weekly activity'
+              commit -m 'chore: refresh public activity and fixture bench'
           git push origin HEAD:main
+      - name: Surface a failed fixture run
+        env:
+          TEST_OUTCOME: ${{ steps.fixture_tests.outcome }}
+          ACTIVITY_OUTCOME: ${{ steps.activity.outcome }}
+        run: python3 -c "import json,os; r=json.load(open('data/scoreboard.json')); assert r['passed'] and os.environ['TEST_OUTCOME'] == 'success' and os.environ['ACTIVITY_OUTCOME'] == 'success', 'A refresh check failed; inspect this run and the published timestamps/results.'"

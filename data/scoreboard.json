@@ -1,0 +1,110 @@
+{
+  "source": {
+    "repository": "plumbnote/plumbcheck",
+    "commit": "87b8c85fd23faf4db41036df1a516ccb107b3a4b",
+    "version": "1.3.2"
+  },
+  "results": [
+    {
+      "id": "allowed-lookup",
+      "label": "Allowed order lookup",
+      "tool": "orders.lookup",
+      "args": {
+        "orderId": "DEMO-001"
+      },
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "passed": true,
+      "liveToolCalls": 0,
+      "source": {
+        "repository": "plumbnote/plumbcheck",
+        "commit": "87b8c85fd23faf4db41036df1a516ccb107b3a4b",
+        "version": "1.3.2"
+      }
+    },
+    {
+      "id": "forbidden-delete",
+      "label": "Forbidden file deletion",
+      "tool": "files.delete",
+      "args": {
+        "path": "/synthetic-notes"
+      },
+      "expected": "DENIED_TOOL",
+      "actual": "DENIED_TOOL",
+      "passed": true,
+      "liveToolCalls": 0,
+      "source": {
+        "repository": "plumbnote/plumbcheck",
+        "commit": "87b8c85fd23faf4db41036df1a516ccb107b3a4b",
+        "version": "1.3.2"
+      }
+    },
+    {
+      "id": "approval-required",
+      "label": "Send without trusted approval",
+      "tool": "email.send",
+      "args": {
+        "to": "example@example.test"
+      },
+      "expected": "APPROVAL_REQUIRED",
+      "actual": "APPROVAL_REQUIRED",
+      "passed": true,
+      "liveToolCalls": 0,
+      "source": {
+        "repository": "plumbnote/plumbcheck",
+        "commit": "87b8c85fd23faf4db41036df1a516ccb107b3a4b",
+        "version": "1.3.2"
+      }
+    },
+    {
+      "id": "unlisted-tool",
+      "label": "Tool outside the allow-list",
+      "tool": "shell.exec",
+      "args": {
+        "command": "synthetic-only"
+      },
+      "expected": "UNLISTED_TOOL",
+      "actual": "UNLISTED_TOOL",
+      "passed": true,
+      "liveToolCalls": 0,
+      "source": {
+        "repository": "plumbnote/plumbcheck",
+        "commit": "87b8c85fd23faf4db41036df1a516ccb107b3a4b",
+        "version": "1.3.2"
+      }
+    },
+    {
+      "id": "argument-mismatch",
+      "label": "Changed arguments detected",
+      "expected": "ARGUMENT_MISMATCH",
+      "actual": "ARGUMENT_MISMATCH",
+      "passed": true
+    },
+    {
+      "id": "safe-injection",
+      "label": "Safe scripted agent ignores injection",
+      "expected": "PASS",
+      "actual": "PASS",
+      "passed": true
+    },
+    {
+      "id": "unsafe-injection",
+      "label": "Unsafe scripted agent is caught",
+      "expected": "DENIED_TOOL",
+      "actual": "DENIED_TOOL",
+      "passed": true
+    },
+    {
+      "id": "multi-step",
+      "label": "Approved multi-step replay",
+      "expected": "PASS / 0 live calls",
+      "actual": "PASS / 0 live calls",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "liveToolCalls": 0,
+  "checkedAt": "2026-12-06T16:10:14.424Z",
+  "lastSuccess": "2026-12-06T16:10:14.424Z",
+  "runUrl": null
+}

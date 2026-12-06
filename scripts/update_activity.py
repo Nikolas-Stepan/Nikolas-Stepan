@@ -80,9 +80,21 @@ def summarise(events, now):
             continue
         if date.tzinfo is None or not (start <= date <= now and date < end) or not event.get("id"):
             continue
-        if event["id"] in seen:
+        payload = event.get("payload", {})
+        number = payload.get("number") or payload.get("pull_request", {}).get("number")
+        key = event["id"]
+        if event["type"] == "PullRequestEvent" and number:
+            key = (repo.lower(), number, "merged" if is_merged(payload) else payload.get("action"))
+        elif event["type"] == "PullRequestReviewEvent" and number:
+            key = (repo.lower(), number, event["type"], event["created_at"])
+        elif event["type"] == "ReleaseEvent":
+            key = (repo.lower(), event["type"], event["created_at"])
+        # A push to somebody else's fork is not a personal shipping highlight.
+        if event["type"] == "PushEvent" and repo.split("/")[0].lower() not in {USERNAME.lower(), "plumbnote"}:
             continue
-        seen.add(event["id"])
+        if key in seen:
+            continue
+        seen.add(key)
         selected.append({**event, "canonical_repo": repo, "date": date})
     selected.sort(key=lambda event: event["date"], reverse=True)
     counts = Counter()
@@ -176,9 +188,14 @@ def render_markdown(summary):
         merged = sum(e["type"] == "PullRequestEvent" and is_merged(e.get("payload", {})) for e in events)
         reviews = sum(e["type"] in {"PullRequestReviewEvent", "PullRequestReviewCommentEvent", "IssueCommentEvent"} for e in events)
         lines.append(f"| {label} | {pushes} | {opened} | {merged} | {reviews} |")
-    lines += ["", "**Recent public work**", ""]
+    releases = sum(e["type"] == "ReleaseEvent" for e in summary["events"])
+    external = len({(e["canonical_repo"], e.get("payload", {}).get("number") or e.get("payload", {}).get("pull_request", {}).get("number")) for e in summary["events"] if e["type"] == "PullRequestEvent" and e["canonical_repo"].split("/")[0].lower() not in {USERNAME.lower(), "plumbnote"}})
+    lines += ["", f"This week I opened **{c['opened']} public PRs**, had **{c['merged']} merged**, and published **{releases} releases**. My public work touched **{c['repos']} repositories**, including **{external} upstream PRs**. Counts describe observed activity, not hours worked.", "", "**Recent public work**", ""]
     chosen, seen, per_repo = [], set(), Counter()
     for event in summary["events"]:
+        # External PRs/reviews have their own section below; avoid repeating them.
+        if event["canonical_repo"].split("/")[0].lower() not in {USERNAME.lower(), "plumbnote"} and event["type"] in {"PullRequestEvent", "PullRequestReviewEvent", "PullRequestReviewCommentEvent"}:
+            continue
         line = event_line(event)
         # Collapse repeated push events in one repo, but retain distinct PRs.
         key = (event["type"], event["canonical_repo"]) if event["type"] == "PushEvent" else line
@@ -190,7 +207,7 @@ def render_markdown(summary):
             break
     lines.extend(chosen or ["A quiet week in the public feed. Some work happens away from public repositories."])
     if summary["limited"]:
-        lines += ["", "*GitHub's 300-event feed cap was reached inside this window; counts may be partial.*"]
+        lines += ["", "*Coverage is partial: GitHub's 300-event feed cap was reached, or a supplementary search was incomplete. Explicitly public PR/review searches and release history supplement the feed; pushes and comments can still be undercounted. Zero means none observed.*"]
     lines += ["", f"<sub>Last refreshed: {now:%d %B %Y, %H:%M %Z} · [Public activity feed](https://github.com/{USERNAME}?tab=activity)</sub>"]
     return "\n".join(lines)
 
@@ -217,7 +234,7 @@ def cache_event(event):
     """Store only fields needed for public rendering, never the full API payload."""
     payload = event.get("payload", {})
     pr = payload.get("pull_request", {})
-    minimal_payload = {"action": payload.get("action"), "number": payload.get("number"),
+    minimal_payload = {"action": payload.get("action"), "number": payload.get("number"), "review_id": payload.get("review_id"),
                        "pull_request": {"number": pr.get("number"), "merged": pr.get("merged"),
                                         "title": pr.get("title"), "head": {"ref": pr.get("head", {}).get("ref")}}}
     return {"id": event["id"], "public": True, "type": event["type"], "actor": {"id": USER_ID},
@@ -244,9 +261,16 @@ def replace_section(readme, content, start=START, end=END):
 
 def main():
     events = fetch_events()
+    from public_search import supplement
+    now = datetime.now(timezone.utc)
+    extra, search_limited = supplement(now, TZ)
     cache_path = ROOT / "data" / "activity-week.json"
     cached = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
-    summary = combine_week(events, cached, datetime.now(timezone.utc))
+    summary = combine_week(events, cached, now)
+    feed_limited = summary["limited"]
+    # Prefer supplementary records with full PR titles over compact feed records.
+    summary = summarise(extra + [cache_event(e) for e in summary["events"]], now)
+    summary["limited"] = feed_limited or search_limited
     path = ROOT / "README.md"
     readme = replace_section(path.read_text(encoding="utf-8"), render_markdown(summary))
     readme = replace_section(readme, render_collaboration(summary), COLLAB_START, COLLAB_END)

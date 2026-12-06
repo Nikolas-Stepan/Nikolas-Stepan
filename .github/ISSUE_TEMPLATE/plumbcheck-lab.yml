@@ -1,0 +1,16 @@
+name: Would PlumbCheck allow this?
+description: Run one of four real policy fixtures. No live tools or models.
+title: 'plumbcheck: try a fixture'
+body:
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Demo
+      description: Choose a canned example. The bot replies with the rule and closes this issue.
+      options:
+        - allowed-lookup
+        - forbidden-delete
+        - approval-required
+        - unlisted-tool
+    validations:
+      required: true
