@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Nikolas Stepan — AI solutions engineer</title>
+<desc id="desc">From messy workflows to working AI systems. Technical founder of Plumbnote in Budapest.</desc>
+<defs>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#233242" stroke-width="0.6"/></pattern>
+ <linearGradient id="edge"><stop stop-color="#b9f36b"/><stop offset="1" stop-color="#6ad8d2"/></linearGradient>
+</defs>
+<rect width="1200" height="420" rx="20" fill="#0d1822"/>
+<rect x="720" width="480" height="420" fill="url(#grid)"/>
+<path d="M34 36H1166" stroke="#344552"/>
+<circle cx="46" cy="61" r="5" fill="#b9f36b"/>
+<text x="64" y="66" fill="#b9f36b" font-family="Consolas,monospace" font-size="13" letter-spacing="2">NIKOLAS STEPAN</text>
+<text x="1162" y="66" text-anchor="end" fill="#a4b7c5" font-family="Consolas,monospace" font-size="12">BUILDER'S FIELD NOTES / 01</text>
+<text x="42" y="139" fill="#eaf3f7" font-family="Segoe UI,Arial,sans-serif" font-size="20">AI solutions engineer · Founder @ Plumbnote</text>
+<text x="39" y="216" fill="#f2f6ec" font-family="Segoe UI,Arial,sans-serif" font-weight="750" font-size="62" letter-spacing="-2">Messy workflows.</text>
+<text x="39" y="287" fill="#b9f36b" font-family="Segoe UI,Arial,sans-serif" font-weight="750" font-size="62" letter-spacing="-2">Working systems.</text>
+<text x="43" y="326" fill="#aec0cb" font-family="Segoe UI,Arial,sans-serif" font-size="17">A little curiosity. A lot of testing. Useful things shipped.</text>
+<path d="M820 130H875V192H1050V270H1110" stroke="url(#edge)" stroke-width="3" fill="none"/>
+<path d="M875 192H790V270H880" stroke="#446170" stroke-width="2" fill="none"/>
+<rect x="775" y="105" width="84" height="50" rx="10" fill="#162833" stroke="#5d7c8b"/>
+<text x="817" y="135" text-anchor="middle" fill="#d5e7ee" font-family="Consolas,monospace" font-size="14">IDEA</text>
+<rect x="900" y="167" width="105" height="50" rx="10" fill="#1e342d" stroke="#b9f36b"/>
+<text x="952" y="198" text-anchor="middle" fill="#b9f36b" font-family="Consolas,monospace" font-size="14">BUILD</text>
+<rect x="880" y="245" width="88" height="50" rx="10" fill="#152b33" stroke="#6ad8d2"/>
+<text x="924" y="275" text-anchor="middle" fill="#88e7e1" font-family="Consolas,monospace" font-size="14">TEST</text>
+<circle cx="1110" cy="270" r="14" fill="#b9f36b"/>
+<path d="m1103 270 5 5 9-11" fill="none" stroke="#193024" stroke-width="3"/>
+<text x="1110" y="313" text-anchor="middle" fill="#a8c0cb" font-family="Consolas,monospace" font-size="12">SHIP IT</text>
+<circle cx="875" cy="192" r="5" fill="#6ad8d2"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+<path d="M34 363H1166" stroke="#344552"/>
+<text x="43" y="393" fill="#9fb3c1" font-family="Consolas,monospace" font-size="12" letter-spacing="1">BUDAPEST, HU / REMOTE</text>
+<text x="1157" y="393" text-anchor="end" fill="#9fb3c1" font-family="Consolas,monospace" font-size="12" letter-spacing="1">AI · AUTOMATION · OPEN SOURCE</text>
+</svg>

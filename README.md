@@ -1,96 +1,137 @@
-<div align="center">
-
-# Hi, I'm Nikolas 👋
-
-### Founder of **[Plumbnote](https://plumbnote.com)**: an online-first AI & automation studio
-
-<a href="https://plumbnote.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=3024FF&center=true&vCenter=true&width=640&lines=I+build+AI+agents+and+automations;Local-first%2C+open-source+tools+for+agent+builders;Unit+tests+for+what+your+AI+agent+does;We+find+the+true+line+of+your+brand." alt="Typing intro: I build AI agents and automations, open-source tools for agent builders" /></a>
-
-[![Website](https://img.shields.io/badge/plumbnote.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://plumbnote.com)
-[![X](https://img.shields.io/badge/@plumbnote-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/plumbnote)
-[![LinkedIn](https://img.shields.io/badge/Plumbnote-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/plumbnote)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/plumbnote.bsky.social)
-[![Email](https://img.shields.io/badge/hello@plumbnote.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@plumbnote.com)
-
-</div>
-
----
-
-## 🧭 What I do
-
-I run **Plumbnote**, a small studio that builds the boring, reliable plumbing behind AI:
-
-- 🤖 **AI agents and multi-agent systems** that take repetitive work off a team, with approvals where it matters
-- ⚙️ **Workflow automation** and **API / e-commerce integrations** that keep running when nobody is watching
-- 🕸️ **Web scraping and data enrichment** pipelines
-- 🧪 **Testing and guardrails for agents**: if an agent can send, refund or delete, it should have tests
-- 📣 **Content that keeps a brand visible**, from social posts to generative-engine optimization
-
-Everything I open-source follows the same rules: **local-first · no account · no telemetry · MIT**.
-
----
-
-## ⭐ Flagship: PlumbCheck
-
-<a href="https://github.com/stepan4002/plumbcheck"><img src="https://raw.githubusercontent.com/stepan4002/plumbcheck/main/docs/images/demo.gif" alt="PlumbCheck catching an agent that obeys a prompt injection hidden in a tool reply" width="720"></a>
-
-**[PlumbCheck](https://github.com/stepan4002/plumbcheck)** is unit tests for what your AI agent *does*: replay tool calls from fixtures, block forbidden or unapproved actions, attack the agent with prompt injection, and compare models, with zero live tool calls.
-
-[![npm](https://img.shields.io/npm/v/plumbcheck?style=flat-square&logo=npm)](https://www.npmjs.com/package/plumbcheck)
-[![PyPI](https://img.shields.io/pypi/v/plumbcheck?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/plumbcheck/)
-[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.stepan4002%2Fplumbcheck-6E56CF?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=plumbcheck)
-[![GitHub Action](https://img.shields.io/badge/GitHub_Action-stepan4002%2Fplumbcheck@v1-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/plumbcheck)
-
-```sh
-npx plumbcheck init        # JS / TS agents
-pip install plumbcheck     # Python agents
-npx -y plumbcheck control  # let Claude or another assistant write and run the tests (MCP)
-```
-
-📊 Read the benchmark: [**The bigger model failed our prompt-injection tests by refusing to work**](https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html) · ▶️ [Try it in your browser](https://stepan4002.github.io/plumbcheck/playground/)
-
----
-
-## 🧰 The Plumbnote open-source toolbox
-
-| | Project | What it does | Stack |
-|:-:|---|---|---|
-| 🧪 | **[PlumbCheck](https://github.com/stepan4002/plumbcheck)** | Regression tests for AI agents' tool calls, prompt-injection attacks, model comparison | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🚦 | **[PlumbGate](https://github.com/stepan4002/plumbgate)** | Default-deny approval policies, one-time human approvals and an audit log for agent tool calls | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🩺 | **[PlumbDoctor](https://github.com/stepan4002/plumbdoctor)** | Find the first broken handoff in a failed automation run, rank fixes, replay against regressions | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Qt](https://img.shields.io/badge/-Qt-41CD52?style=flat-square&logo=qt&logoColor=white) |
-| 🔁 | **[PlumbCode](https://github.com/stepan4002/plumbcode)** | Hand a coding task between Claude Code, Codex, Kimi Code, OpenCode and local Ollama without losing it | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🔎 | **[PlumbScout](https://github.com/stepan4002/plumbscout)** | Catch every supplier price change: row-level diffs, alerts, scheduled scans, webhooks | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Qt](https://img.shields.io/badge/-Qt-41CD52?style=flat-square&logo=qt&logoColor=white) |
-| ✍️ | **[PlumbStudio](https://github.com/stepan4002/plumbstudio)** | One product brief → reviewed, on-brand copy for email, social, LinkedIn and blog | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 🏠 | **[PlumbCenter](https://github.com/stepan4002/plumbcenter)** | One hub to install, update and control every Plumbnote app | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-
-**Also open source:** 🎙️ [FlowClone](https://github.com/stepan4002/flow-clone): free, on-device voice dictation for Windows and Android · 📝 [Writing Assistant](https://github.com/stepan4002/writing-assistant): private, offline grammar and style checker
-
----
-
-## 🛠️ Tools I build with
+<a href="https://nikolasstepan.com"><img src="assets/hero.svg" width="100%" alt="Nikolas Stepan — from messy workflows to working AI systems. AI solutions, automation and open source. Budapest, Hungary." /></a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,kotlin,qt,electron,react,nextjs,githubactions,git,linux,windows,vscode&perline=14" alt="Python, JavaScript, TypeScript, Node.js, Kotlin, Qt, Electron, React, Next.js, GitHub Actions, Git, Linux, Windows, VS Code" />
+  <a href="https://nikolasstepan.com"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/plumbnote"><b>Open source ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://plumbnote.com"><b>Plumbnote ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/nikolas-stepan-545417221/"><b>LinkedIn ↗</b></a> &nbsp; / &nbsp;
+  <a href="mailto:nikostepan24@gmail.com"><b>Say hello ↗</b></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/MCP-6E56CF?style=for-the-badge&logoColor=white" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+### A business problem is a good place to start.
+
+I'm **Nikolas**, an **AI Solutions Engineer** and technical founder of **[Plumbnote](https://plumbnote.com)**, based in **Budapest**. I turn business bottlenecks into AI applications, agent workflows and API integrations that people can actually use.
+
+I work across **discovery, architecture, AI-assisted implementation, testing and deployment**. Claude Code, Codex and other coding agents are part of how I build; the requirements, integration decisions and verification are mine to own.
+
+**What interests me:** agents that ask before acting · local tools that respect your data · automations you can inspect · turning a promising demo into something maintainable.
+
+<img src="assets/pipeline.svg" width="100%" alt="My delivery loop: understand the problem, design the system, build, test and ship, then learn from real use." />
+
+## The AI workbench
+
+<p>
+  <a href="https://openai.com/codex/"><img src="assets/badges/openai.svg" alt="OpenAI and Codex" height="34" /></a>
+  <a href="https://claude.com/product/claude-code"><img src="assets/badges/claude.svg" alt="Claude Code" height="34" /></a>
+  <a href="https://ai.google.dev/"><img src="assets/badges/gemini.svg" alt="Google Gemini" height="34" /></a>
+  <a href="https://ollama.com/"><img src="assets/badges/ollama.svg" alt="Ollama" height="34" /></a>
+  <a href="https://www.kimi.com/"><img src="assets/badges/kimi.svg" alt="Kimi and Kimi Code" height="34" /></a>
+  <a href="https://opencode.ai/"><img src="assets/badges/opencode.svg" alt="OpenCode" height="34" /></a>
 </p>
 
----
+**OpenAI / GPT / Codex** for AI-assisted delivery and agent integrations. **Claude / Claude Code**, including the **Opus, Sonnet and Haiku** families. **Gemini** for Google's AI ecosystem. **Ollama** for local model workflows. **Kimi / Kimi Code** and **OpenCode** in the coding-agent toolbox.
 
-## 🤝 Work with Plumbnote
+The connective tissue: **MCP**, tool calling, structured outputs, human approvals and regression tests. I build across providers and keep the model choice open to testing.
 
-Need an agent, an automation or an integration that just works? **[Start a project on plumbnote.com](https://plumbnote.com)** or write to **[hello@plumbnote.com](mailto:hello@plumbnote.com)**. The studio works in English, French, Spanish, Czech, Slovak, Hungarian and Polish.
+## Open source, with useful plumbing
 
-Want to contribute? Every Plumbnote repo has **good first issues**, and I reply quickly. Say hi in [PlumbCheck's Discussions](https://github.com/stepan4002/plumbcheck/discussions).
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<div align="center">
+### 🧪 [PlumbCheck](https://github.com/plumbnote/plumbcheck)
 
-<sub>⭐ If one of these tools saves you time, a star helps other people find it.</sub>
+**Test what your AI agent does.**
 
-</div>
+Replay tool calls, probe prompt injection, catch forbidden actions and compare models. JavaScript, Python, MCP and CI.
+
+[Explore the repo →](https://github.com/plumbnote/plumbcheck) · [Try the playground →](https://plumbnote.github.io/plumbcheck/playground/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔁 [PlumbCode](https://github.com/plumbnote/plumbcode)
+
+**Keep the task. Change the coding agent.**
+
+Hand work between Claude Code, Codex, Kimi Code, OpenCode and local Ollama, with the goal, diff and test evidence intact.
+
+[Explore the repo →](https://github.com/plumbnote/plumbcode)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚦 [PlumbGate](https://github.com/plumbnote/plumbgate)
+
+**Give agents boundaries.**
+
+Default-deny tool policies, one-time human approvals and an audit log. A zero-dependency Python core with a desktop interface.
+
+[Explore the repo →](https://github.com/plumbnote/plumbgate)
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [PlumbDoctor](https://github.com/plumbnote/plumbdoctor)
+
+**Find the broken handoff.**
+
+Diagnose failed automation runs, rank possible fixes and replay against regressions. Local CLI and native Qt desktop app.
+
+[Explore the repo →](https://github.com/plumbnote/plumbdoctor)
+
+</td>
+</tr>
+</table>
+
+Also on the bench: **[PlumbScout](https://github.com/plumbnote/plumbscout)** for supplier price changes · **[PlumbStudio](https://github.com/plumbnote/plumbstudio)** for reviewed content workflows · **[PlumbCenter](https://github.com/plumbnote/plumbcenter)** to bring the tools together.
+
+Beyond Plumbnote: **[FlowClone](https://github.com/Nikolas-Stepan/flow-clone)** for on-device dictation · **[Writing Assistant](https://github.com/Nikolas-Stepan/writing-assistant)** for offline grammar and style.
+
+<details>
+<summary><b>▶ Watch an agent fail safely</b></summary>
+<br />
+<a href="https://github.com/plumbnote/plumbcheck"><img src="https://raw.githubusercontent.com/plumbnote/plumbcheck/main/docs/images/demo.gif" width="760" alt="PlumbCheck demo: catching a prompt injection hidden in a tool response." /></a>
+</details>
+
+## The rest of the toolkit
+
+| Layer | Tools & technologies |
+| :--- | :--- |
+| **Languages** | Python · TypeScript · JavaScript · SQL · HTML / CSS · Kotlin · Bash · PowerShell |
+| **Web & APIs** | React · Next.js · Node.js · FastAPI · REST APIs |
+| **Desktop & local** | Qt / PySide6 · Electron · Ollama · Windows · Linux |
+| **Agents & integrations** | MCP · OpenAI Agents · LangChain / LangGraph · CrewAI · AutoGen · Pydantic AI |
+| **Data & automation** | PostgreSQL · SQLite · n8n · webhooks · scraping · catalogue workflows |
+| **Build & ship** | Git · GitHub · GitHub Actions · Docker · Vercel · Playwright |
+| **Voice** | Twilio · ElevenLabs · on-device transcription |
+
+## This week, in public
+
+<img src="assets/activity.svg" width="100%" alt="Last seven days of public GitHub work: pushes, opened and merged pull requests, repositories touched, and a daily activity chart. Text details follow." />
+
+<!-- ACTIVITY:START -->
+**30 Nov – 06 Dec 2026** · 48 pushes · 21 PRs opened · 15 PRs merged · 42 repositories
+
+- 05 Dec — Pushed work to **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck)
+- 05 Dec — Closed issue in **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck/issues)
+- 04 Dec — Opened PR **#468** in **e2b-dev/awesome-ai-sdks**: add-plumbcheck [↗](https://github.com/e2b-dev/awesome-ai-sdks/pull/468)
+- 04 Dec — Opened issue in **521xueweihan/HelloGitHub** [↗](https://github.com/521xueweihan/HelloGitHub/issues)
+- 04 Dec — Pushed work to **mayankdhingra02/plumbcheck** [↗](https://github.com/mayankdhingra02/plumbcheck)
+
+*GitHub's 300-event feed cap was reached inside this window; counts may be partial.*
+
+<sub>Last refreshed: 06 December 2026 · Europe/Budapest · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<!-- ACTIVITY:END -->
+
+<sub>Updates daily around 07:23 Europe/Budapest. Public GitHub work only; private/client activity is excluded. These are event counts, not coding hours or a productivity score. [How it works](docs/AUTOMATION.md).</sub>
+
+## Let's build something useful
+
+I'm open to **AI implementation, solutions engineering and automation work**, including remote roles and consulting. For project walkthroughs, see **[nikolasstepan.com/work](https://nikolasstepan.com/work)**. For studio projects, visit **[plumbnote.com](https://plumbnote.com)**.
+
+**English · French · Spanish · Czech · Slovak** &nbsp; / &nbsp; **Budapest, Hungary**
+
+<p align="center"><sub>The plumbing should be boring. The possibilities shouldn't.</sub></p>
