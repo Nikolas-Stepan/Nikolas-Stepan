@@ -2,7 +2,7 @@ name: Refresh public activity
 
 on:
   schedule:
-    - cron: '23 7 * * *'
+    - cron: '0 0 * * *'
       timezone: Europe/Budapest
   workflow_dispatch:
   push:
@@ -28,13 +28,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Test public-only filtering and rendering
         run: python3 -m unittest discover -s tests -v
-      - name: Refresh the seven-day board
+      - name: Refresh the Monday–Saturday work log
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/update_activity.py
       - name: Commit changed profile assets
         run: |
-          git add README.md assets/activity.svg
+          git add README.md data/activity-week.json
           if git diff --cached --quiet; then
             echo "The profile is already up to date."
             exit 0

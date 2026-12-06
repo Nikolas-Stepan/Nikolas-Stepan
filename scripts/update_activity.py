@@ -1,4 +1,4 @@
-"""Refresh a public-only seven-day work log. Python standard library only."""
+"""Refresh a public-only Monday–Saturday work log as native Markdown."""
 from collections import Counter
 from datetime import datetime, time, timedelta, timezone
 from html import escape
@@ -17,6 +17,8 @@ USER_ID = 59897014
 TZ = ZoneInfo("Europe/Budapest")
 START = "<!-- ACTIVITY:START -->"
 END = "<!-- ACTIVITY:END -->"
+COLLAB_START = "<!-- COLLABORATION:START -->"
+COLLAB_END = "<!-- COLLABORATION:END -->"
 PUBLIC_PLUMB_REPOS = {"plumbcheck", "plumbcode", "plumbgate", "plumbdoctor", "plumbscout", "plumbstudio", "plumbcenter"}
 WORK_TYPES = {"PushEvent", "PullRequestEvent", "PullRequestReviewEvent", "PullRequestReviewCommentEvent", "IssuesEvent", "IssueCommentEvent", "ReleaseEvent"}
 
@@ -60,8 +62,9 @@ def fetch_events():
 
 def summarise(events, now):
     now = now.astimezone(TZ)
-    first_day = now.date() - timedelta(days=6)
+    first_day = now.date() - timedelta(days=now.weekday())
     start = datetime.combine(first_day, time.min, tzinfo=TZ)
+    end = datetime.combine(first_day + timedelta(days=6), time.min, tzinfo=TZ)
     selected, seen = [], set()
     for event in events:
         if event.get("public") is not True or event.get("actor", {}).get("id") != USER_ID:
@@ -75,7 +78,7 @@ def summarise(events, now):
             date = parse_date(event["created_at"])
         except (ValueError, KeyError, TypeError):
             continue
-        if date.tzinfo is None or not start <= date <= now or not event.get("id"):
+        if date.tzinfo is None or not (start <= date <= now and date < end) or not event.get("id"):
             continue
         if event["id"] in seen:
             continue
@@ -95,7 +98,7 @@ def summarise(events, now):
             counts["merged"] += 1
     counts["repos"] = len({event["canonical_repo"] for event in selected})
     # The API window is capped. Be conservative if any returned event is in-window
-    # and there is no evidence that the full seven days fit in the returned feed.
+    # and there is no evidence that the full working week fits in the feed.
     dates = []
     for event in events:
         try:
@@ -105,7 +108,7 @@ def summarise(events, now):
         except (ValueError, KeyError, TypeError):
             pass
     limited = len(events) >= 300 and bool(dates) and min(dates) >= start
-    return {"events": selected, "counts": counts, "daily": daily, "first_day": first_day, "now": now, "limited": limited}
+    return {"events": selected, "counts": counts, "daily": daily, "first_day": first_day, "last_day": first_day + timedelta(days=5), "now": now, "limited": limited}
 
 
 def is_merged(payload):
@@ -154,7 +157,26 @@ def event_line(event):
 
 def render_markdown(summary):
     c, now, first = summary["counts"], summary["now"], summary["first_day"]
-    lines = [f"**{first:%d %b} – {now:%d %b %Y}** · {c['pushes']} pushes · {c['opened']} PRs opened · {c['merged']} PRs merged · {c['repos']} repositories", ""]
+    last = summary["last_day"]
+    lines = [f"**Week of {first:%d %b} – {last:%d %b %Y}** · Monday–Saturday · Europe/Budapest", "",
+             "| Pushes | PRs opened | PRs merged | Repositories |",
+             "| :---: | :---: | :---: | :---: |",
+             f"| **{c['pushes']}** | **{c['opened']}** | **{c['merged']}** | **{c['repos']}** |", "",
+             "| Day | Pushes | PRs opened | PRs merged | Reviews & comments |",
+             "| :--- | ---: | ---: | ---: | ---: |"]
+    for i in range(6):
+        day = first + timedelta(days=i)
+        label = f"{day:%A} · {day:%d %b}"
+        if day > now.date():
+            lines.append(f"| {label} | — | — | — | — |")
+            continue
+        events = [e for e in summary["events"] if e["date"].astimezone(TZ).date() == day]
+        pushes = sum(e["type"] == "PushEvent" for e in events)
+        opened = sum(e["type"] == "PullRequestEvent" and e.get("payload", {}).get("action") == "opened" for e in events)
+        merged = sum(e["type"] == "PullRequestEvent" and is_merged(e.get("payload", {})) for e in events)
+        reviews = sum(e["type"] in {"PullRequestReviewEvent", "PullRequestReviewCommentEvent", "IssueCommentEvent"} for e in events)
+        lines.append(f"| {label} | {pushes} | {opened} | {merged} | {reviews} |")
+    lines += ["", "**Recent public work**", ""]
     chosen, seen, per_repo = [], set(), Counter()
     for event in summary["events"]:
         line = event_line(event)
@@ -169,47 +191,70 @@ def render_markdown(summary):
     lines.extend(chosen or ["A quiet week in the public feed. Some work happens away from public repositories."])
     if summary["limited"]:
         lines += ["", "*GitHub's 300-event feed cap was reached inside this window; counts may be partial.*"]
-    lines += ["", f"<sub>Last refreshed: {now:%d %B %Y} · Europe/Budapest · [Public activity feed](https://github.com/{USERNAME}?tab=activity)</sub>"]
+    lines += ["", f"<sub>Last refreshed: {now:%d %B %Y, %H:%M %Z} · [Public activity feed](https://github.com/{USERNAME}?tab=activity)</sub>"]
     return "\n".join(lines)
 
 
-def render_svg(summary):
-    c, now = summary["counts"], summary["now"]
-    font = "Segoe UI,Arial,sans-serif"
-    mono = "Consolas,monospace"
-    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="266" viewBox="0 0 1200 266" role="img"><title>Public work, last seven days</title><desc>{c["pushes"]} pushes, {c["opened"]} pull requests opened, {c["merged"]} merged and {c["repos"]} repositories.</desc><rect width="1200" height="266" rx="18" fill="#0d1822"/><text x="32" y="39" fill="#b9f36b" font-family="{mono}" font-size="14" letter-spacing="2">THIS WEEK, IN PUBLIC</text><text x="32" y="63" fill="#9fb3c1" font-family="{font}" font-size="13">{summary["first_day"]:%d %b} – {now:%d %b %Y} / Europe/Budapest</text>']
-    for i, (key, label) in enumerate([("pushes", "PUSHES"), ("opened", "PRS OPENED"), ("merged", "PRS MERGED"), ("repos", "REPOSITORIES")]):
-        x = 32 + 170 * i
-        parts.append(f'<rect x="{x}" y="88" width="151" height="121" rx="12" fill="#172833" stroke="#314956"/><text x="{x+17}" y="149" fill="#eef4eb" font-family="{font}" font-size="42" font-weight="700">{c[key]}</text><text x="{x+17}" y="182" fill="#b1c6d1" font-family="{mono}" font-size="11">{label}</text>')
-    dates = [summary["first_day"] + timedelta(days=i) for i in range(7)]
-    peak = max([summary["daily"][day] for day in dates] + [1])
-    parts.append(f'<text x="775" y="67" fill="#acc4cf" font-family="{mono}" font-size="12">PUBLIC WORK EVENTS / DAY</text>')
-    for i, day in enumerate(dates):
-        x, value = 778 + i * 54, summary["daily"][day]
-        height = 100 * value / peak if value else 3
-        parts.append(f'<rect x="{x}" y="{192-height:.1f}" width="31" height="{height:.1f}" rx="4" fill="{"#b9f36b" if i == 6 else "#65b9b8"}"/><text x="{x+15}" y="{181-height:.1f}" text-anchor="middle" fill="#d5e3e9" font-family="{mono}" font-size="12">{value}</text><text x="{x+15}" y="215" text-anchor="middle" fill="#9fb3c1" font-family="{mono}" font-size="11">{day:%a}</text>')
-    note = "Feed cap reached: counts may be partial." if summary["limited"] else "Public activity only. A work log, not a productivity score."
-    parts.append(f'<text x="32" y="245" fill="#95aebc" font-family="{font}" font-size="12">{escape(note)}</text></svg>')
-    return "".join(parts)
+def render_collaboration(summary):
+    lines, seen = [], set()
+    for event in summary["events"]:
+        owner = event["canonical_repo"].split("/")[0].lower()
+        if owner in {USERNAME.lower(), "plumbnote"} or event["type"] not in {"PullRequestEvent", "PullRequestReviewEvent", "PullRequestReviewCommentEvent"}:
+            continue
+        payload = event.get("payload", {})
+        number = payload.get("number") or payload.get("pull_request", {}).get("number")
+        key = (event["canonical_repo"], number, event["type"])
+        if key in seen:
+            continue
+        seen.add(key)
+        lines.append(event_line(event))
+        if len(lines) == 4:
+            break
+    return "\n".join(lines or ["Recent public PRs and reviews in other people's projects will appear here as I contribute."])
 
 
-def replace_section(readme, content):
-    if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(END) < readme.index(START):
+def cache_event(event):
+    """Store only fields needed for public rendering, never the full API payload."""
+    payload = event.get("payload", {})
+    pr = payload.get("pull_request", {})
+    minimal_payload = {"action": payload.get("action"), "number": payload.get("number"),
+                       "pull_request": {"number": pr.get("number"), "merged": pr.get("merged"),
+                                        "title": pr.get("title"), "head": {"ref": pr.get("head", {}).get("ref")}}}
+    return {"id": event["id"], "public": True, "type": event["type"], "actor": {"id": USER_ID},
+            "repo": {"name": event["canonical_repo"]}, "created_at": event["created_at"], "payload": minimal_payload}
+
+
+def combine_week(events, cached, now):
+    fresh = summarise(events, now)
+    if cached.get("week_start") == fresh["first_day"].isoformat():
+        summary = summarise(cached.get("events", []) + events, now)
+        summary["limited"] = fresh["limited"] or cached.get("limited", False)
+    else:
+        summary = fresh
+    return summary
+
+
+def replace_section(readme, content, start=START, end=END):
+    if readme.count(start) != 1 or readme.count(end) != 1 or readme.index(end) < readme.index(start):
         raise ValueError("README must have one ordered activity marker pair; refusing to overwrite it.")
-    before, remainder = readme.split(START, 1)
-    _, after = remainder.split(END, 1)
-    return f"{before}{START}\n{content}\n{END}{after}"
+    before, remainder = readme.split(start, 1)
+    _, after = remainder.split(end, 1)
+    return f"{before}{start}\n{content}\n{end}{after}"
 
 
 def main():
     events = fetch_events()
-    summary = summarise(events, datetime.now(timezone.utc))
+    cache_path = ROOT / "data" / "activity-week.json"
+    cached = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    summary = combine_week(events, cached, datetime.now(timezone.utc))
     path = ROOT / "README.md"
     readme = replace_section(path.read_text(encoding="utf-8"), render_markdown(summary))
-    svg = render_svg(summary)
-    (ROOT / "assets").mkdir(exist_ok=True)
+    readme = replace_section(readme, render_collaboration(summary), COLLAB_START, COLLAB_END)
+    cache = {"week_start": summary["first_day"].isoformat(), "limited": summary["limited"],
+             "events": [cache_event(event) for event in summary["events"]]}
+    cache_path.parent.mkdir(exist_ok=True)
     path.write_text(readme, encoding="utf-8")
-    (ROOT / "assets" / "activity.svg").write_text(svg, encoding="utf-8")
+    cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Refreshed public activity: {len(summary['events'])} work events across {summary['counts']['repos']} repositories.")
 
 

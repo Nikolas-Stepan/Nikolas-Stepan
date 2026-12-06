@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://nikolasstepan.com"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/plumbnote"><b>Open source ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Nikolas-Stepan?tab=repositories"><b>My repositories ↗</b></a> &nbsp; / &nbsp;
   <a href="https://plumbnote.com"><b>Plumbnote ↗</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/nikolas-stepan-545417221/"><b>LinkedIn ↗</b></a> &nbsp; / &nbsp;
   <a href="mailto:nikostepan24@gmail.com"><b>Say hello ↗</b></a>
@@ -10,7 +10,7 @@
 
 ### A business problem is a good place to start.
 
-I'm **Nikolas**, an **AI Solutions Engineer** and technical founder of **[Plumbnote](https://plumbnote.com)**, based in **Budapest**. I turn business bottlenecks into AI applications, agent workflows and API integrations that people can actually use.
+I'm **Nikolas**, an **AI Solutions Engineer** based in **Budapest**. I turn business bottlenecks into AI applications, agent workflows and API integrations that people can actually use.
 
 I work across **discovery, architecture, AI-assisted implementation, testing and deployment**. Claude Code, Codex and other coding agents are part of how I build; the requirements, integration decisions and verification are mine to own.
 
@@ -33,7 +33,18 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 
 The connective tissue: **MCP**, tool calling, structured outputs, human approvals and regression tests. I build across providers and keep the model choice open to testing.
 
-## Open source, with useful plumbing
+## Contributing beyond my own projects
+
+I'm expanding my open-source work through upstream PRs, integrations, tests and documentation. This space follows my public PRs and reviews in other people's projects as that work grows.
+
+<!-- COLLABORATION:START -->
+- 04 Dec — Opened PR **#468** in **e2b-dev/awesome-ai-sdks**: add-plumbcheck [↗](https://github.com/e2b-dev/awesome-ai-sdks/pull/468)
+- 04 Dec — Opened PR **#120** in **beyefendi/awesome-llm-security**: add-plumbcheck [↗](https://github.com/beyefendi/awesome-llm-security/pull/120)
+- 04 Dec — Opened PR **#30** in **talhaanwarch/awesome-llmops-platforms**: add-plumbcheck [↗](https://github.com/talhaanwarch/awesome-llmops-platforms/pull/30)
+- 04 Dec — Opened PR **#217** in **tugkanboz/awesome-ai-testing**: add-plumbcheck [↗](https://github.com/tugkanboz/awesome-ai-testing/pull/217)
+<!-- COLLABORATION:END -->
+
+## Selected things I've built
 
 <table>
 <tr>
@@ -50,6 +61,19 @@ Replay tool calls, probe prompt injection, catch forbidden actions and compare m
 </td>
 <td width="50%" valign="top">
 
+### 🎙️ [FlowClone](https://github.com/Nikolas-Stepan/flow-clone)
+
+**Speak first. Type less.**
+
+On-device voice dictation for Windows and Android. A practical experiment in making everyday work easier with local AI.
+
+[Explore the repo →](https://github.com/Nikolas-Stepan/flow-clone)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔁 [PlumbCode](https://github.com/plumbnote/plumbcode)
 
 **Keep the task. Change the coding agent.**
@@ -59,36 +83,21 @@ Hand work between Claude Code, Codex, Kimi Code, OpenCode and local Ollama, with
 [Explore the repo →](https://github.com/plumbnote/plumbcode)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### 🚦 [PlumbGate](https://github.com/plumbnote/plumbgate)
+### 📝 [Writing Assistant](https://github.com/Nikolas-Stepan/writing-assistant)
 
-**Give agents boundaries.**
+**A second pair of eyes, offline.**
 
-Default-deny tool policies, one-time human approvals and an audit log. A zero-dependency Python core with a desktop interface.
+An offline grammar and style checker, built around useful feedback and keeping your writing on your own machine.
 
-[Explore the repo →](https://github.com/plumbnote/plumbgate)
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 [PlumbDoctor](https://github.com/plumbnote/plumbdoctor)
-
-**Find the broken handoff.**
-
-Diagnose failed automation runs, rank possible fixes and replay against regressions. Local CLI and native Qt desktop app.
-
-[Explore the repo →](https://github.com/plumbnote/plumbdoctor)
+[Explore the repo →](https://github.com/Nikolas-Stepan/writing-assistant)
 
 </td>
 </tr>
 </table>
 
-Also on the bench: **[PlumbScout](https://github.com/plumbnote/plumbscout)** for supplier price changes · **[PlumbStudio](https://github.com/plumbnote/plumbstudio)** for reviewed content workflows · **[PlumbCenter](https://github.com/plumbnote/plumbcenter)** to bring the tools together.
-
-Beyond Plumbnote: **[FlowClone](https://github.com/Nikolas-Stepan/flow-clone)** for on-device dictation · **[Writing Assistant](https://github.com/Nikolas-Stepan/writing-assistant)** for offline grammar and style.
+I also founded **[Plumbnote](https://plumbnote.com)**, where I publish tools for agent approvals, automation diagnostics and content workflows. [Browse the full toolbox →](https://github.com/plumbnote)
 
 <details>
 <summary><b>▶ Watch an agent fail safely</b></summary>
@@ -110,10 +119,23 @@ Beyond Plumbnote: **[FlowClone](https://github.com/Nikolas-Stepan/flow-clone)** 
 
 ## This week, in public
 
-<img src="assets/activity.svg" width="100%" alt="Last seven days of public GitHub work: pushes, opened and merged pull requests, repositories touched, and a daily activity chart. Text details follow." />
-
 <!-- ACTIVITY:START -->
-**30 Nov – 06 Dec 2026** · 48 pushes · 21 PRs opened · 15 PRs merged · 42 repositories
+**Week of 30 Nov – 05 Dec 2026** · Monday–Saturday · Europe/Budapest
+
+| Pushes | PRs opened | PRs merged | Repositories |
+| :---: | :---: | :---: | :---: |
+| **48** | **21** | **15** | **42** |
+
+| Day | Pushes | PRs opened | PRs merged | Reviews & comments |
+| :--- | ---: | ---: | ---: | ---: |
+| Monday · 30 Nov | 0 | 0 | 0 | 0 |
+| Tuesday · 01 Dec | 0 | 0 | 0 | 0 |
+| Wednesday · 02 Dec | 9 | 0 | 0 | 0 |
+| Thursday · 03 Dec | 28 | 16 | 11 | 8 |
+| Friday · 04 Dec | 8 | 5 | 3 | 7 |
+| Saturday · 05 Dec | 3 | 0 | 1 | 3 |
+
+**Recent public work**
 
 - 05 Dec — Pushed work to **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck)
 - 05 Dec — Closed issue in **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck/issues)
@@ -123,10 +145,10 @@ Beyond Plumbnote: **[FlowClone](https://github.com/Nikolas-Stepan/flow-clone)** 
 
 *GitHub's 300-event feed cap was reached inside this window; counts may be partial.*
 
-<sub>Last refreshed: 06 December 2026 · Europe/Budapest · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 06 December 2026, 16:43 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
-<sub>Updates daily around 07:23 Europe/Budapest. Public GitHub work only; private/client activity is excluded. These are event counts, not coding hours or a productivity score. [How it works](docs/AUTOMATION.md).</sub>
+<sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
 
 ## Let's build something useful
 

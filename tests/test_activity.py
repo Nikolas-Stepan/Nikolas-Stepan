@@ -2,10 +2,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 import sys
 import unittest
-import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from update_activity import USER_ID, summarise, render_markdown, render_svg, replace_section
+from update_activity import USER_ID, summarise, render_markdown, render_collaboration, replace_section, combine_week, cache_event
 
 NOW = datetime(2026, 12, 6, 12, tzinfo=timezone.utc)
 
@@ -49,11 +48,48 @@ class ActivityTests(unittest.TestCase):
         self.assertNotIn("<img", text)
         self.assertIn(r"\[click\]", text)
 
-    def test_cap_notice_and_zero_activity_svg(self):
+    def test_cap_notice_and_native_tables(self):
         summary = summarise([event(str(i)) for i in range(300)], NOW)
         self.assertTrue(summary["limited"])
         self.assertIn("partial", render_markdown(summary))
-        ET.fromstring(render_svg(summarise([], NOW)))
+        text = render_markdown(summarise([], NOW))
+        self.assertIn("| Pushes | PRs opened |", text)
+        self.assertIn("| Saturday", text)
+        self.assertNotIn("| Sunday", text)
+        self.assertNotIn("<img", text)
+
+    def test_midweek_does_not_include_previous_week(self):
+        wednesday = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+        summary = summarise([event("previous", created_at="2026-12-05T12:00:00Z"), event("monday", created_at="2026-12-07T08:00:00Z")], wednesday)
+        self.assertEqual(summary["first_day"].isoformat(), "2026-12-07")
+        self.assertEqual(summary["counts"]["pushes"], 1)
+        self.assertIn("| Thursday · 10 Dec | —", render_markdown(summary))
+
+    def test_sunday_is_excluded_but_saturday_is_preserved(self):
+        summary = summarise([event("sat", created_at="2026-12-05T22:59:59Z"), event("sun", created_at="2026-12-05T23:00:00Z")], NOW)
+        self.assertEqual(summary["counts"]["pushes"], 1)
+        self.assertEqual(summary["last_day"].isoformat(), "2026-12-05")
+
+    def test_monday_midnight_resets_the_week(self):
+        monday_midnight = datetime(2026, 12, 6, 23, tzinfo=timezone.utc)
+        summary = summarise([event("sat"), event("new", created_at="2026-12-06T23:00:00Z")], monday_midnight)
+        self.assertEqual(summary["first_day"].isoformat(), "2026-12-07")
+        self.assertEqual([e["id"] for e in summary["events"]], ["new"])
+
+    def test_week_cache_retains_observed_events_and_resets(self):
+        first = summarise([event("saved")], NOW)
+        cached = {"week_start": "2026-11-30", "events": [cache_event(e) for e in first["events"]]}
+        same_week = combine_week([event("fresh")], cached, NOW)
+        self.assertEqual(same_week["counts"]["pushes"], 2)
+        next_week = combine_week([], cached, datetime(2026, 12, 7, 12, tzinfo=timezone.utc))
+        self.assertEqual(next_week["counts"]["pushes"], 0)
+
+    def test_collaboration_uses_external_prs_and_reviews_only(self):
+        events = [event("own", type="PullRequestEvent", payload={"action": "opened"}), event("outside", type="PullRequestEvent", repo={"name": "external/project"}, payload={"action": "opened", "number": 5}), event("private", type="PullRequestEvent", public=False, repo={"name": "client/private"})]
+        text = render_collaboration(summarise(events, NOW))
+        self.assertIn("external/project", text)
+        self.assertNotIn("plumbnote/plumbcheck", text)
+        self.assertNotIn("client/private", text)
 
     def test_only_marked_section_is_replaced(self):
         original = "Keep intro\n<!-- ACTIVITY:START -->old<!-- ACTIVITY:END -->\nKeep footer"

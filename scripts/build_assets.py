@@ -24,7 +24,7 @@ def build():
 <circle cx="46" cy="61" r="5" fill="#b9f36b"/>
 <text x="64" y="66" fill="#b9f36b" font-family="{MONO}" font-size="13" letter-spacing="2">NIKOLAS STEPAN</text>
 <text x="1162" y="66" text-anchor="end" fill="#a4b7c5" font-family="{MONO}" font-size="12">BUILDER'S FIELD NOTES / 01</text>
-<text x="42" y="139" fill="#eaf3f7" font-family="{FONT}" font-size="20">AI solutions engineer · Founder @ Plumbnote</text>
+<text x="42" y="139" fill="#eaf3f7" font-family="{FONT}" font-size="20">AI solutions engineer · Automation &amp; integrations</text>
 <text x="39" y="216" fill="#f2f6ec" font-family="{FONT}" font-weight="750" font-size="62" letter-spacing="-2">Messy workflows.</text>
 <text x="39" y="287" fill="#b9f36b" font-family="{FONT}" font-weight="750" font-size="62" letter-spacing="-2">Working systems.</text>
 <text x="43" y="326" fill="#aec0cb" font-family="{FONT}" font-size="17">A little curiosity. A lot of testing. Useful things shipped.</text>
