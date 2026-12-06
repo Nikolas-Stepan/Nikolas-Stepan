@@ -116,6 +116,13 @@ class ActivityTests(unittest.TestCase):
         self.assertNotIn("external/project", render_markdown(summary))
         self.assertIn("external/project", render_collaboration(summary))
 
+    def test_campaign_fork_pushes_are_not_featured(self):
+        summary = summarise([event("own-fork", repo={"name": "Nikolas-Stepan/awesome-example"}), event("original")], NOW)
+        summary["original_repos"] = {"plumbnote/plumbcheck"}
+        text = render_markdown(summary)
+        self.assertNotIn("awesome-example", text)
+        self.assertIn("plumbnote/plumbcheck", text)
+
 
 if __name__ == "__main__":
     unittest.main()

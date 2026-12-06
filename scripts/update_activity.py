@@ -196,6 +196,8 @@ def render_markdown(summary):
         # External PRs/reviews have their own section below; avoid repeating them.
         if event["canonical_repo"].split("/")[0].lower() not in {USERNAME.lower(), "plumbnote"} and event["type"] in {"PullRequestEvent", "PullRequestReviewEvent", "PullRequestReviewCommentEvent"}:
             continue
+        if event["type"] == "PushEvent" and summary.get("original_repos") is not None and event["canonical_repo"].lower() not in summary["original_repos"]:
+            continue
         line = event_line(event)
         # Collapse repeated push events in one repo, but retain distinct PRs.
         key = (event["type"], event["canonical_repo"]) if event["type"] == "PushEvent" else line
@@ -263,7 +265,7 @@ def main():
     events = fetch_events()
     from public_search import supplement
     now = datetime.now(timezone.utc)
-    extra, search_limited = supplement(now, TZ)
+    extra, search_limited, original_repos = supplement(now, TZ)
     cache_path = ROOT / "data" / "activity-week.json"
     cached = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
     summary = combine_week(events, cached, now)
@@ -271,6 +273,7 @@ def main():
     # Prefer supplementary records with full PR titles over compact feed records.
     summary = summarise(extra + [cache_event(e) for e in summary["events"]], now)
     summary["limited"] = feed_limited or search_limited
+    summary["original_repos"] = original_repos
     path = ROOT / "README.md"
     readme = replace_section(path.read_text(encoding="utf-8"), render_markdown(summary))
     readme = replace_section(readme, render_collaboration(summary), COLLAB_START, COLLAB_END)

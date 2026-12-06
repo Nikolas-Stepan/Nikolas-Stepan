@@ -21,8 +21,9 @@ class PublicSearchTests(unittest.TestCase):
                 return [{"private": True, "full_name": "secret/client"}, {"private": False, "fork": True, "full_name": "someone/fork"}]
             raise AssertionError(f"Unexpected request: {path}")
         with patch("public_search.get", side_effect=fake):
-            records, limited = supplement(datetime(2026, 12, 6, 12, tzinfo=timezone.utc), ZoneInfo("Europe/Budapest"))
+            records, limited, originals = supplement(datetime(2026, 12, 6, 12, tzinfo=timezone.utc), ZoneInfo("Europe/Budapest"))
         self.assertFalse(limited)
+        self.assertEqual(originals, set())
         self.assertEqual(len(records), 3)
         self.assertEqual(len([r for r in records if r["type"] == "PullRequestReviewEvent"]), 1)
         self.assertTrue(all("is:public" in q for q in queries))

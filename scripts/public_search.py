@@ -26,7 +26,7 @@ def supplement(now, tz):
     start = datetime.combine(first, time.min, tzinfo=tz)
     end = min(now, datetime.combine(first + timedelta(days=6), time.min, tzinfo=tz))
     dates = f"{start.astimezone(timezone.utc):%Y-%m-%dT%H:%M:%SZ}..{end.astimezone(timezone.utc):%Y-%m-%dT%H:%M:%SZ}"
-    result, limited = [], False
+    result, limited, original_repos = [], False, set()
     for action, qualifier in [("opened", "created"), ("merged", "merged"), ("reviewed", "updated")]:
         who = f"reviewed-by:{USER}" if action == "reviewed" else f"author:{USER}"
         window = f">={start.astimezone(timezone.utc):%Y-%m-%dT%H:%M:%SZ}" if action == "reviewed" else dates
@@ -67,10 +67,11 @@ def supplement(now, tz):
         for repo in repos:
             if repo.get("private") is not False or repo.get("fork") or repo.get("archived"):
                 continue
+            original_repos.add(repo["full_name"].lower())
             releases = get(f"repos/{repo['full_name']}/releases", {"per_page": 100})
             limited |= len(releases) == 100
             for release in releases:
                 stamp = release.get("published_at")
                 if not release.get("draft") and release.get("author", {}).get("id") == USER_ID and stamp:
                     result.append({"public": True, "actor": {"id": USER_ID}, "repo": {"name": repo["full_name"]}, "id": f"release:{release['id']}", "type": "ReleaseEvent", "created_at": stamp, "payload": {"action": "published", "release_id": release["id"]}})
-    return result, limited
+    return result, limited, original_repos
