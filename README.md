@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 06 Dec 2026, 17:24 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/47672816870)
+Checked 07 Dec 2026, 05:03 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/47746546211)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -113,34 +113,28 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 ## This week, in public
 
 <!-- ACTIVITY:START -->
-**Week of 30 Nov – 05 Dec 2026** · Monday–Saturday · Europe/Budapest
+**Week of 07 Dec – 12 Dec 2026** · Monday–Saturday · Europe/Budapest
 
 | Pushes | PRs opened | PRs merged | Repositories |
 | :---: | :---: | :---: | :---: |
-| **45** | **72** | **54** | **52** |
+| **0** | **0** | **0** | **0** |
 
 | Day | Pushes | PRs opened | PRs merged | Reviews & comments |
 | :--- | ---: | ---: | ---: | ---: |
-| Monday · 30 Nov | 0 | 27 | 24 | 0 |
-| Tuesday · 01 Dec | 0 | 2 | 6 | 0 |
-| Wednesday · 02 Dec | 9 | 11 | 5 | 0 |
-| Thursday · 03 Dec | 28 | 27 | 15 | 8 |
-| Friday · 04 Dec | 5 | 5 | 3 | 7 |
-| Saturday · 05 Dec | 3 | 0 | 1 | 5 |
+| Monday · 07 Dec | 0 | 0 | 0 | 0 |
+| Tuesday · 08 Dec | — | — | — | — |
+| Wednesday · 09 Dec | — | — | — | — |
+| Thursday · 10 Dec | — | — | — | — |
+| Friday · 11 Dec | — | — | — | — |
+| Saturday · 12 Dec | — | — | — | — |
 
-This week I opened **72 public PRs**, had **54 merged**, and published **0 releases**. My public work touched **52 repositories**, including **26 upstream PRs**. Counts describe observed activity, not hours worked.
+This week I opened **0 public PRs**, had **0 merged**, and published **0 releases**. My public work touched **0 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
 
 **Recent public work**
 
-- 05 Dec — Pushed work to **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck)
-- 05 Dec — Closed issue in **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck/issues)
-- 04 Dec — Opened issue in **521xueweihan/HelloGitHub** [↗](https://github.com/521xueweihan/HelloGitHub/issues)
-- 03 Dec — Opened issue in **ruanyf/weekly** [↗](https://github.com/ruanyf/weekly/issues)
-- 03 Dec — Opened issue in **strbbrn/freemcp-registry** [↗](https://github.com/strbbrn/freemcp-registry/issues)
+A quiet week in the public feed. Some work happens away from public repositories.
 
-*Coverage is partial: GitHub's 300-event feed cap was reached, or a supplementary search was incomplete. Explicitly public PR/review searches and release history supplement the feed; pushes and comments can still be undercounted. Zero means none observed.*
-
-<sub>Last refreshed: 06 December 2026, 17:24 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 07 December 2026, 05:03 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
@@ -180,10 +174,7 @@ This week I opened **72 public PRs**, had **54 merged**, and published **0 relea
 I'm expanding my open-source work through upstream PRs, integrations, tests and documentation. This space follows my public PRs and reviews in other people's projects as that work grows.
 
 <!-- COLLABORATION:START -->
-- 04 Dec — Opened PR **#468** in **e2b-dev/awesome-ai-sdks**: Add PlumbCheck: tool-call regression tests for AI agents [↗](https://github.com/e2b-dev/awesome-ai-sdks/pull/468)
-- 04 Dec — Opened PR **#120** in **beyefendi/awesome-llm-security**: Add PlumbCheck to emerging MCP &amp; Agent Scanners [↗](https://github.com/beyefendi/awesome-llm-security/pull/120)
-- 04 Dec — Opened PR **#30** in **talhaanwarch/awesome-llmops-platforms**: Add PlumbCheck to Evaluation and testing [↗](https://github.com/talhaanwarch/awesome-llmops-platforms/pull/30)
-- 04 Dec — Opened PR **#217** in **tugkanboz/awesome-ai-testing**: Add: PlumbCheck [↗](https://github.com/tugkanboz/awesome-ai-testing/pull/217)
+Recent public PRs and reviews in other people's projects will appear here as I contribute.
 <!-- COLLABORATION:END -->
 
 ## Let's build something useful
