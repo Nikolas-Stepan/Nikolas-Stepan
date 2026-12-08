@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 07 Dec 2026, 05:03 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/47746546211)
+Checked 08 Dec 2026, 09:02 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/48015835163)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -117,24 +117,28 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 
 | Pushes | PRs opened | PRs merged | Repositories |
 | :---: | :---: | :---: | :---: |
-| **0** | **0** | **0** | **0** |
+| **2** | **8** | **7** | **11** |
 
 | Day | Pushes | PRs opened | PRs merged | Reviews & comments |
 | :--- | ---: | ---: | ---: | ---: |
-| Monday · 07 Dec | 0 | 0 | 0 | 0 |
-| Tuesday · 08 Dec | — | — | — | — |
+| Monday · 07 Dec | 2 | 0 | 0 | 19 |
+| Tuesday · 08 Dec | 0 | 8 | 7 | 0 |
 | Wednesday · 09 Dec | — | — | — | — |
 | Thursday · 10 Dec | — | — | — | — |
 | Friday · 11 Dec | — | — | — | — |
 | Saturday · 12 Dec | — | — | — | — |
 
-This week I opened **0 public PRs**, had **0 merged**, and published **0 releases**. My public work touched **0 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
+This week I opened **8 public PRs**, had **7 merged**, and published **0 releases**. My public work touched **11 repositories**, including **1 upstream PRs**. Counts describe observed activity, not hours worked.
 
 **Recent public work**
 
-A quiet week in the public feed. Some work happens away from public repositories.
+- 08 Dec — Merged PR **#1** in **plumbnote/plumbbridge**: Build the PlumbBridge MVP: OpenAPI operations as MCP tools [↗](https://github.com/plumbnote/plumbbridge/pull/1)
+- 08 Dec — Merged PR **#13** in **plumbnote/plumbcenter**: Fresh-machine installs, uninstall, real launch, plumbnote sources (prepares 1.2.0) [↗](https://github.com/plumbnote/plumbcenter/pull/13)
+- 08 Dec — Merged PR **#17** in **plumbnote/plumbgate**: Harden approvals and audit, add a real demo and MCP proxy (prepares 1.2.0) [↗](https://github.com/plumbnote/plumbgate/pull/17)
+- 08 Dec — Merged PR **#12** in **plumbnote/plumbscout**: Fail closed on broken scans, exact prices, safer network access (prepares 1.2.0) [↗](https://github.com/plumbnote/plumbscout/pull/12)
+- 08 Dec — Closed issue in **plumbnote/plumbcode** [↗](https://github.com/plumbnote/plumbcode/issues)
 
-<sub>Last refreshed: 07 December 2026, 05:03 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 08 December 2026, 09:02 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
@@ -174,7 +178,7 @@ A quiet week in the public feed. Some work happens away from public repositories
 I'm expanding my open-source work through upstream PRs, integrations, tests and documentation. This space follows my public PRs and reviews in other people's projects as that work grows.
 
 <!-- COLLABORATION:START -->
-Recent public PRs and reviews in other people's projects will appear here as I contribute.
+- 08 Dec — Opened PR **#144** in **apify/n8n-nodes-apify**: fix: don't retry non-GET requests on 5xx responses [↗](https://github.com/apify/n8n-nodes-apify/pull/144)
 <!-- COLLABORATION:END -->
 
 ## Let's build something useful
