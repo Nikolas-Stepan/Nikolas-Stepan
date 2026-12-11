@@ -3,6 +3,581 @@
   "limited": false,
   "events": [
     {
+      "id": "search:plumbnote/plumbcenter:19:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-12-10T16:33:32Z",
+      "payload": {
+        "action": "opened",
+        "number": 19,
+        "review_id": null,
+        "pull_request": {
+          "number": 19,
+          "merged": false,
+          "title": "feat: use PlumbCenter from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:16:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-12-10T16:33:11Z",
+      "payload": {
+        "action": "opened",
+        "number": 16,
+        "review_id": null,
+        "pull_request": {
+          "number": 16,
+          "merged": false,
+          "title": "feat: use PlumbCode from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbdoctor:17:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbdoctor"
+      },
+      "created_at": "2026-12-10T16:29:45Z",
+      "payload": {
+        "action": "opened",
+        "number": 17,
+        "review_id": null,
+        "pull_request": {
+          "number": 17,
+          "merged": false,
+          "title": "feat: use PlumbDoctor from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbscout:17:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-12-10T16:28:26Z",
+      "payload": {
+        "action": "opened",
+        "number": 17,
+        "review_id": null,
+        "pull_request": {
+          "number": 17,
+          "merged": false,
+          "title": "feat: use PlumbScout from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:22:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-12-10T16:28:05Z",
+      "payload": {
+        "action": "opened",
+        "number": 22,
+        "review_id": null,
+        "pull_request": {
+          "number": 22,
+          "merged": false,
+          "title": "feat: use PlumbGate from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:19:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-10T16:27:59Z",
+      "payload": {
+        "action": "opened",
+        "number": 19,
+        "review_id": null,
+        "pull_request": {
+          "number": 19,
+          "merged": false,
+          "title": "feat: use PlumbStudio from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbbridge:6:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbbridge"
+      },
+      "created_at": "2026-12-10T16:24:46Z",
+      "payload": {
+        "action": "opened",
+        "number": 6,
+        "review_id": null,
+        "pull_request": {
+          "number": 6,
+          "merged": false,
+          "title": "feat: use PlumbBridge from Claude, Cursor and VS Code (MCP + skill)",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22967293945",
+      "public": true,
+      "type": "IssueCommentEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "huggingface/smolagents"
+      },
+      "created_at": "2026-12-10T13:42:45Z",
+      "payload": {
+        "action": "created",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22956884718",
+      "public": true,
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "huggingface/smolagents"
+      },
+      "created_at": "2026-12-10T11:59:18Z",
+      "payload": {
+        "action": "opened",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22956111304",
+      "public": true,
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "BerriAI/litellm"
+      },
+      "created_at": "2026-12-10T11:51:17Z",
+      "payload": {
+        "action": "opened",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcenter:18:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcenter"
+      },
+      "created_at": "2026-12-10T11:44:06Z",
+      "payload": {
+        "action": "opened",
+        "number": 18,
+        "review_id": null,
+        "pull_request": {
+          "number": 18,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbstudio:18:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-10T11:41:28Z",
+      "payload": {
+        "action": "opened",
+        "number": 18,
+        "review_id": null,
+        "pull_request": {
+          "number": 18,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbcode:15:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbcode"
+      },
+      "created_at": "2026-12-10T11:40:40Z",
+      "payload": {
+        "action": "opened",
+        "number": 15,
+        "review_id": null,
+        "pull_request": {
+          "number": 15,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbdoctor:16:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbdoctor"
+      },
+      "created_at": "2026-12-10T11:35:30Z",
+      "payload": {
+        "action": "opened",
+        "number": 16,
+        "review_id": null,
+        "pull_request": {
+          "number": 16,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbscout:16:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-12-10T11:35:09Z",
+      "payload": {
+        "action": "opened",
+        "number": 16,
+        "review_id": null,
+        "pull_request": {
+          "number": 16,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "29715964417",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbscout"
+      },
+      "created_at": "2026-12-10T11:34:57Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbgate:21:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbgate"
+      },
+      "created_at": "2026-12-10T11:33:51Z",
+      "payload": {
+        "action": "opened",
+        "number": 21,
+        "review_id": null,
+        "pull_request": {
+          "number": 21,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "search:plumbnote/plumbbridge:5:opened",
+      "public": true,
+      "type": "PullRequestEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbbridge"
+      },
+      "created_at": "2026-12-10T11:25:41Z",
+      "payload": {
+        "action": "opened",
+        "number": 5,
+        "review_id": null,
+        "pull_request": {
+          "number": 5,
+          "merged": false,
+          "title": "polish: simpler code, faster first run",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22953169562",
+      "public": true,
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "openai/openai-agents-js"
+      },
+      "created_at": "2026-12-10T11:20:43Z",
+      "payload": {
+        "action": "opened",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22953161066",
+      "public": true,
+      "type": "IssuesEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "modelcontextprotocol/servers"
+      },
+      "created_at": "2026-12-10T11:20:38Z",
+      "payload": {
+        "action": "opened",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22952274888",
+      "public": true,
+      "type": "IssueCommentEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "openai/openai-agents-js"
+      },
+      "created_at": "2026-12-10T11:11:31Z",
+      "payload": {
+        "action": "created",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "22952273500",
+      "public": true,
+      "type": "IssueCommentEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "google/adk-js"
+      },
+      "created_at": "2026-12-10T11:11:30Z",
+      "payload": {
+        "action": "created",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "29779472317",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "Nikolas-Stepan/Task-auto-app"
+      },
+      "created_at": "2026-12-10T07:40:35Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
       "id": "22927484783",
       "public": true,
       "type": "IssuesEvent",
@@ -278,6 +853,56 @@
       }
     },
     {
+      "id": "29731006496",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "Nikolas-Stepan/Task-auto-app"
+      },
+      "created_at": "2026-12-09T23:46:27Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "29783729147",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-09T23:38:33Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
       "id": "search:plumbnote/plumbcode:13:opened",
       "public": true,
       "type": "PullRequestEvent",
@@ -296,6 +921,31 @@
           "number": 13,
           "merged": false,
           "title": "feat: suite exit-code convention",
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "29728359666",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbbridge"
+      },
+      "created_at": "2026-12-09T23:22:33Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
           "head": {
             "ref": null
           }
@@ -453,6 +1103,31 @@
       }
     },
     {
+      "id": "29780046156",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "plumbnote/plumbstudio"
+      },
+      "created_at": "2026-12-09T23:04:57Z",
+      "payload": {
+        "action": null,
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
       "id": "22888110350",
       "public": true,
       "type": "IssuesEvent",
@@ -540,6 +1215,31 @@
       "created_at": "2026-12-09T21:40:05Z",
       "payload": {
         "action": "opened",
+        "number": null,
+        "review_id": null,
+        "pull_request": {
+          "number": null,
+          "merged": null,
+          "title": null,
+          "head": {
+            "ref": null
+          }
+        }
+      }
+    },
+    {
+      "id": "29755674742",
+      "public": true,
+      "type": "PushEvent",
+      "actor": {
+        "id": 59897014
+      },
+      "repo": {
+        "name": "Nikolas-Stepan/spillway-testers"
+      },
+      "created_at": "2026-12-09T21:29:07Z",
+      "payload": {
+        "action": null,
         "number": null,
         "review_id": null,
         "pull_request": {
