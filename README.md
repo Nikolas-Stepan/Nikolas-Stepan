@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 12 Dec 2026, 13:12 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/48972695621)
+Checked 13 Dec 2026, 10:55 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49095263874)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -138,7 +138,7 @@ This week I opened **48 public PRs**, had **10 merged**, and published **0 relea
 - 10 Dec — Opened PR **#17** in **plumbnote/plumbdoctor**: feat: use PlumbDoctor from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbdoctor/pull/17)
 - 10 Dec — Opened PR **#17** in **plumbnote/plumbscout**: feat: use PlumbScout from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbscout/pull/17)
 
-<sub>Last refreshed: 12 December 2026, 13:12 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 13 December 2026, 10:55 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
