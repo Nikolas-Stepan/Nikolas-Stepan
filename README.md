@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 13 Dec 2026, 10:55 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49095263874)
+Checked 14 Dec 2026, 11:32 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49265880366)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -113,32 +113,28 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 ## This week, in public
 
 <!-- ACTIVITY:START -->
-**Week of 07 Dec – 12 Dec 2026** · Monday–Saturday · Europe/Budapest
+**Week of 14 Dec – 19 Dec 2026** · Monday–Saturday · Europe/Budapest
 
 | Pushes | PRs opened | PRs merged | Repositories |
 | :---: | :---: | :---: | :---: |
-| **62** | **48** | **10** | **21** |
+| **0** | **0** | **0** | **0** |
 
 | Day | Pushes | PRs opened | PRs merged | Reviews & comments |
 | :--- | ---: | ---: | ---: | ---: |
-| Monday · 07 Dec | 8 | 0 | 0 | 19 |
-| Tuesday · 08 Dec | 40 | 18 | 10 | 2 |
-| Wednesday · 09 Dec | 1 | 0 | 0 | 1 |
-| Thursday · 10 Dec | 13 | 30 | 0 | 4 |
-| Friday · 11 Dec | 0 | 0 | 0 | 0 |
-| Saturday · 12 Dec | 0 | 0 | 0 | 0 |
+| Monday · 14 Dec | 0 | 0 | 0 | 0 |
+| Tuesday · 15 Dec | — | — | — | — |
+| Wednesday · 16 Dec | — | — | — | — |
+| Thursday · 17 Dec | — | — | — | — |
+| Friday · 18 Dec | — | — | — | — |
+| Saturday · 19 Dec | — | — | — | — |
 
-This week I opened **48 public PRs**, had **10 merged**, and published **0 releases**. My public work touched **21 repositories**, including **1 upstream PRs**. Counts describe observed activity, not hours worked.
+This week I opened **0 public PRs**, had **0 merged**, and published **0 releases**. My public work touched **0 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
 
 **Recent public work**
 
-- 10 Dec — Opened PR **#19** in **plumbnote/plumbcenter**: feat: use PlumbCenter from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbcenter/pull/19)
-- 10 Dec — Pushed work to **Nikolas-Stepan/Task-auto-app** [↗](https://github.com/Nikolas-Stepan/Task-auto-app)
-- 10 Dec — Opened PR **#16** in **plumbnote/plumbcode**: feat: use PlumbCode from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbcode/pull/16)
-- 10 Dec — Opened PR **#17** in **plumbnote/plumbdoctor**: feat: use PlumbDoctor from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbdoctor/pull/17)
-- 10 Dec — Opened PR **#17** in **plumbnote/plumbscout**: feat: use PlumbScout from Claude, Cursor and VS Code (MCP + skill) [↗](https://github.com/plumbnote/plumbscout/pull/17)
+A quiet week in the public feed. Some work happens away from public repositories.
 
-<sub>Last refreshed: 13 December 2026, 10:55 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 14 December 2026, 11:31 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
@@ -178,7 +174,7 @@ This week I opened **48 public PRs**, had **10 merged**, and published **0 relea
 I'm expanding my open-source work through upstream PRs, integrations, tests and documentation. This space follows my public PRs and reviews in other people's projects as that work grows.
 
 <!-- COLLABORATION:START -->
-- 08 Dec — Opened PR **#144** in **apify/n8n-nodes-apify**: fix: don't retry non-GET requests on 5xx responses [↗](https://github.com/apify/n8n-nodes-apify/pull/144)
+Recent public PRs and reviews in other people's projects will appear here as I contribute.
 <!-- COLLABORATION:END -->
 
 ## Let's build something useful
