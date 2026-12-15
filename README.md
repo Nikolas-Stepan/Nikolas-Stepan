@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 14 Dec 2026, 11:32 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49265880366)
+Checked 15 Dec 2026, 17:27 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49589259825)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -117,24 +117,28 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 
 | Pushes | PRs opened | PRs merged | Repositories |
 | :---: | :---: | :---: | :---: |
-| **0** | **0** | **0** | **0** |
+| **3** | **0** | **0** | **3** |
 
 | Day | Pushes | PRs opened | PRs merged | Reviews & comments |
 | :--- | ---: | ---: | ---: | ---: |
-| Monday · 14 Dec | 0 | 0 | 0 | 0 |
-| Tuesday · 15 Dec | — | — | — | — |
+| Monday · 14 Dec | 3 | 0 | 0 | 1 |
+| Tuesday · 15 Dec | 0 | 0 | 0 | 0 |
 | Wednesday · 16 Dec | — | — | — | — |
 | Thursday · 17 Dec | — | — | — | — |
 | Friday · 18 Dec | — | — | — | — |
 | Saturday · 19 Dec | — | — | — | — |
 
-This week I opened **0 public PRs**, had **0 merged**, and published **0 releases**. My public work touched **0 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
+This week I opened **0 public PRs**, had **0 merged**, and published **1 releases**. My public work touched **3 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
 
 **Recent public work**
 
-A quiet week in the public feed. Some work happens away from public repositories.
+- 14 Dec — Closed issue in **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck/issues)
+- 14 Dec — Pushed work to **plumbnote/plumbcheck** [↗](https://github.com/plumbnote/plumbcheck)
+- 14 Dec — Pushed work to **Nikolas-Stepan/spillway** [↗](https://github.com/Nikolas-Stepan/spillway)
+- 14 Dec — Published release in **Nikolas-Stepan/spillway** [↗](https://github.com/Nikolas-Stepan/spillway/releases)
+- 14 Dec — Pushed work to **Nikolas-Stepan/language-learning-app** [↗](https://github.com/Nikolas-Stepan/language-learning-app)
 
-<sub>Last refreshed: 14 December 2026, 11:31 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 15 December 2026, 17:26 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
