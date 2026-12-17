@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 16 Dec 2026, 11:06 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49771028759)
+Checked 17 Dec 2026, 04:03 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/49964368645)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -124,7 +124,7 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 | Monday · 14 Dec | 8 | 0 | 0 | 1 |
 | Tuesday · 15 Dec | 0 | 0 | 0 | 0 |
 | Wednesday · 16 Dec | 0 | 0 | 0 | 0 |
-| Thursday · 17 Dec | — | — | — | — |
+| Thursday · 17 Dec | 0 | 0 | 0 | 0 |
 | Friday · 18 Dec | — | — | — | — |
 | Saturday · 19 Dec | — | — | — | — |
 
@@ -138,7 +138,7 @@ This week I opened **0 public PRs**, had **0 merged**, and published **1 release
 - 14 Dec — Published release in **Nikolas-Stepan/spillway** [↗](https://github.com/Nikolas-Stepan/spillway/releases)
 - 14 Dec — Pushed work to **Nikolas-Stepan/language-learning-app** [↗](https://github.com/Nikolas-Stepan/language-learning-app)
 
-<sub>Last refreshed: 16 December 2026, 11:05 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 17 December 2026, 04:03 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
