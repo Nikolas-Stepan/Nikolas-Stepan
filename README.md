@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 18 Dec 2026, 02:58 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/50205484087)
+Checked 19 Dec 2026, 02:55 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/50428283353)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -117,28 +117,28 @@ I also founded **[PlumbNote](https://plumbnote.com)**, where I publish tools for
 
 | Pushes | PRs opened | PRs merged | Repositories |
 | :---: | :---: | :---: | :---: |
-| **12** | **0** | **0** | **9** |
+| **19** | **0** | **0** | **9** |
 
 | Day | Pushes | PRs opened | PRs merged | Reviews & comments |
 | :--- | ---: | ---: | ---: | ---: |
 | Monday · 14 Dec | 8 | 0 | 0 | 1 |
 | Tuesday · 15 Dec | 0 | 0 | 0 | 0 |
 | Wednesday · 16 Dec | 0 | 0 | 0 | 0 |
-| Thursday · 17 Dec | 4 | 0 | 0 | 2 |
+| Thursday · 17 Dec | 11 | 0 | 0 | 2 |
 | Friday · 18 Dec | 0 | 0 | 0 | 0 |
-| Saturday · 19 Dec | — | — | — | — |
+| Saturday · 19 Dec | 0 | 0 | 0 | 0 |
 
 This week I opened **0 public PRs**, had **0 merged**, and published **1 releases**. My public work touched **9 repositories**, including **0 upstream PRs**. Counts describe observed activity, not hours worked.
 
 **Recent public work**
 
+- 17 Dec — Pushed work to **Nikolas-Stepan/language-learning-app** [↗](https://github.com/Nikolas-Stepan/language-learning-app)
 - 17 Dec — Opened issue in **plumbnote/plumbbridge** [↗](https://github.com/plumbnote/plumbbridge/issues)
 - 17 Dec — Opened issue in **plumbnote/plumbcode** [↗](https://github.com/plumbnote/plumbcode/issues)
 - 17 Dec — Opened issue in **plumbnote/plumbgate** [↗](https://github.com/plumbnote/plumbgate/issues)
 - 17 Dec — Opened issue in **plumbnote/plumbcenter** [↗](https://github.com/plumbnote/plumbcenter/issues)
-- 17 Dec — Opened issue in **plumbnote/plumbstudio** [↗](https://github.com/plumbnote/plumbstudio/issues)
 
-<sub>Last refreshed: 18 December 2026, 02:58 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 19 December 2026, 02:55 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
