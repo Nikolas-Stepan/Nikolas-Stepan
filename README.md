@@ -38,7 +38,7 @@ I work across **discovery, architecture, AI-assisted implementation, testing and
 | Unsafe scripted agent is caught | `DENIED_TOOL` | ✓ |
 | Approved multi-step replay | `PASS / 0 live calls` | ✓ |
 
-Checked 26 Dec 2026, 03:47 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/51886018895)
+Checked 27 Dec 2026, 03:18 CET · [engine 1.3.2 at 87b8c85](https://github.com/plumbnote/plumbcheck/tree/87b8c85fd23faf4db41036df1a516ccb107b3a4b) · [Action run](https://github.com/Nikolas-Stepan/Nikolas-Stepan/actions/runs/52043394051)
 
 <sub>Deterministic synthetic fixtures and scripted agents, executed against the real pinned PlumbCheck engine. This demonstrates tool-call policy and replay checks; it is not a live-model safety guarantee. No AI API keys.</sub>
 <!-- SCOREBOARD:END -->
@@ -134,7 +134,7 @@ This week I opened **0 public PRs**, had **0 merged**, and published **0 release
 
 A quiet week in the public feed. Some work happens away from public repositories.
 
-<sub>Last refreshed: 26 December 2026, 03:47 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
+<sub>Last refreshed: 27 December 2026, 03:18 CET · [Public activity feed](https://github.com/Nikolas-Stepan?tab=activity)</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Native tables and links, refreshed automatically at midnight Europe/Budapest. Monday–Saturday activity accumulates during the week; Sunday preserves the finished week, and Monday starts fresh. Public work only. [How it works](docs/AUTOMATION.md).</sub>
